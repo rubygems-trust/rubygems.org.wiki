@@ -90,3 +90,11 @@ Kernel#require shouldn't be modified to support forks.  It's Kernel#gem's job to
 Simply adding namespaces as supported in RubyGems is not good enough.  It'll quickly fall into the platform problem before platform auto-installs was added.  RubyGems needs to be able to resolve across namespaces to do the right thing.  (Install the newest version that the user trusts.)
 
 @drbrain
+
+---
+
+How do folks feel about the approach yum repositories use?  You may have many repositories, and you can have include/exclude rules for packages based upon repository ("yum.conf":http://linux.die.net/man/5/yum.conf).  You may also do priorities\ by saying that repository B may not overwrite packages in other repositories ("yum-priorities":http://wiki.centos.org/PackageManagement/Yum/Priorities).  I'm not suggesting this as a solution, just a model to look at for ideas.
+
+Along with this, instead of namespacing gems, the repository becomes the namespace.   If I wanted to fork gems and publish them to gemcutter, or any where else I would have *my* repository at repos.gemcutter.org/copiousfreetime and I could have all my forks there. I then give it a higher priority than the gemcutter.org which has a higher priority than rubyforge.org.
+
+@copiousfreetime

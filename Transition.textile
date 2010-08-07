@@ -6,7 +6,7 @@ h2. Schedule
 * Nov 11 – New hardware ready DONE
 * Nov 14 – Migration of GemCutter app/data to RackSpace; point rubygems.org/gemcutter.org there as well.  DONE
 * Nov 17 – Point gems.rubyforge.org to gemcutter.   Disable RubyForge gem index.  DONE  
-* Nov 18-19 - Migrate over accounts, gem namespace ownership.
+* Nov 18-19 - Migrate over accounts, gem namespace ownership.  DONE  
 
 h2. Notes
 <br />

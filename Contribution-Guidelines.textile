@@ -21,7 +21,7 @@ h2. Setup
 Some things you’ll need to do in order to get this project up and running:
 
 * Install the gem bundler: @git clone git://github.com/wycats/bundler; cd bundler; sudo rake install@
-* Install the test dependencies: @gem bundle -u@
+* Install the test dependencies: @gem bundle -u@ (run this in your cloned gemcutter directory)
 * Run the tests: @rake@
 
 For testing/developing the gem, cd into the gem directory. Please keep the code for the gem in there, don’t let it leak out into the Rails app.

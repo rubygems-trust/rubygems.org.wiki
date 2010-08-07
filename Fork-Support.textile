@@ -80,3 +80,13 @@ The more I think about it the more I like the suggestion "Modify the gemspec to 
 Also wanted to point out that one 'sideeffect' of forking (and that we are already seeing currently) is that it becomes quite difficult to debug `require 'activerecord'`. This is not a new problem since potentially any two gems could previously have similar file names, but obviously forking multiplies the problem (a good thing in the long term, but a hassle at the moment ;) With namespacing, `require 'rails/activerecord'` is not adequate for obvious reasons. I not sure the require syntax or functionality should change, but the problem then is how to manage the load paths logically. Otherwise I can forsee multiple gems with multiple namespace dependencies quickly conflicting with each other and causing unforeseen errors. E.g. I have two gems installed 'adamsalter/activerecord' and 'rails/activerecord'. My gem uses a heavily modified version of 'activerecord', the default rails gem requires 'activerecord', does my gem fork break rails?. (Note: that there's nothing stopping this already, namespacing is just bringing the problem to the fore).
 
 @adamsalter
+
+---
+
+If a dependency has a host attached to it and the host goes down the gem can no longer be installed.  Hostnames aren't durable enough (over the course of years) to be used for namespaces.
+
+Kernel#require shouldn't be modified to support forks.  It's Kernel#gem's job to manage the load path.
+
+Simply adding namespaces as supported in RubyGems is not good enough.  It'll quickly fall into the platform problem before platform auto-installs was added.  RubyGems needs to be able to resolve across namespaces to do the right thing.  (Install the newest version that the user trusts.)
+
+@drbrain

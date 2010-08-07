@@ -20,8 +20,11 @@ h2. Setup
 
 Some things you’ll need to do in order to get this project up and running:
 
-* Install the gem bundler: @gem install bundler@
-* Install the test dependencies: @bundle install vendor/bundler_gems@ (run this in your cloned gemcutter directory)
+* Install bundler: @gem install bundler@
+* Move into your cloned gemcutter directory if you haven't already: @cd path_to_clone@
+* Install test dependencies: @bundle install vendor/bundler_gems@
+* Setup a database.yml @cp config/database.yml.example config/database.yml@ (double check/update)
+* Create the databases: @rake db:create:all@
 * Update the db schema: @rake db:migrate@
 * Run the tests: @rake@
 

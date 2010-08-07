@@ -57,3 +57,11 @@ h2. Automatic (Github/Gitosis/Gitorious) Gem
 
 So this would pull down the files and make the server convert them? I'm not sure if I'm cool with this. I'd rather just have the developer do it and then push the gem up. Any other thoughts on this?
 - qrush
+
+h2. Notes from boston.rb meeting
+* It's for gem hosting only. ONLY!
+* Upgrade path should be clear. Remove rubyforge, use gemcutter + github only as primary gem sources.
+* To accomplish this, all rubyforge gems will have to be brought down at first and made available. Essentially a mirror.
+* We'll have to check rubyforge for new gem updates for gems on a regular interval for gems that haven't been verified yet.
+* Figuring out who's the real author of the gem is the real problem
+* One way to do this: author email in gemspec is linked to github username/email, gemcutter sends them a message to verify. (Supposedly, Calendar About Nothing has a similar process)

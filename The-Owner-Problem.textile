@@ -34,3 +34,5 @@ Create a Group model that @has_many@ Users. Essentially acts as an ACL. Possibly
 h2. Discussion
 
 Feel free to add your thoughts/idea here (or above) --@qrush
+
+I know you said that the current setup sucks, are there some concrete reasons why? -- @jbarnette

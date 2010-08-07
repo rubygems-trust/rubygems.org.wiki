@@ -10,7 +10,7 @@ This means you're using a RubyGems version older than 1.3.3, which doesn't suppo
 
 h3. My confirmation email never went through!
 
-If you haven't gotten it, feel free to shoot nick@gemcutter.org an email to get things sorted out.\
+If you haven't gotten it, feel free to shoot nick@gemcutter.org an email to get things sorted out.
 
 h3. @gem push@ fails on Ubuntu with a LoadError: @net/https@
 

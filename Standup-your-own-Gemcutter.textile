@@ -25,7 +25,7 @@ rake db:create db:migrate
 </pre>
 
 
-2) You've got two choices from here, use S3 to store your gems or the local filesystem. If you're using S3, you're all set once you fill in your credentials (next step). Otherwise, edit line 2 of @lib/vault.rb@ to make sure only @Vault::FS@ gets included. 
+2) You've got two choices from here, use S3 to store your gems or the local filesystem. If you're using S3, you're all set once you fill in your credentials (next step). Otherwise, edit line 2 of @lib/vault.rb@ to make sure only @Vault::FS@ gets included. You'll also want to make sure Hostess.local in @app/metal/hostess.rb@ is set to true. (Any patches to make this easier for those standing up their own Gemcutter will be accepted!)
 
 3) Set up @config/secret.rb@ with some app settings. 
 

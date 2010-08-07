@@ -24,6 +24,8 @@ Some things you’ll need to do in order to get this project up and running:
 * Install "redis":http://github.com/antirez/redis, *version 2.0 or higher*. If you have homebrew, do @brew install redis -H@.
 * Move into your cloned gemcutter directory if you haven't already: @cd path_to_clone@
 * Install test dependencies: @bundle install vendor/bundler_gems@
+* Install redis: @brew install redis@
+* start redis: @redis-server@
 * Setup a database.yml @cp config/database.yml.example config/database.yml@ (double check/update)
 * Create the databases: @rake db:create:all@
 * Update the db schema: @rake db:migrate@

@@ -24,6 +24,7 @@ Evaluating some pros/cons of each solution.
 =. |<. Requires modifying Rubygems | | X | X | X |
 =. |<. Cumbersome installation of forks | | | X | |
 =. |<. No polymorphism of gems (i) | X ||||
+=. |<. Won't be accepted into Rubygems (ii) | | | | X |
 
 (i) If another gem or a Rails app explicitly requires qrush-gemcutter, then only that gem satisfies the dependency rather than any 'gemcutter' fork that supports the same API.
 
@@ -39,6 +40,6 @@ Another potential issue which is really worth consideration, is that of encourag
 
 I've added "no polymorphism between forks with the same API" to the cons list. - @drnic
 
-The above version proposal above won't be accepted into RubyGems.  However, alpha portions can be appended to versions and mark the gems as "prerelease" right now.  (gem "rake", "0.8.7.drbrain") - @drbrain
+(ii) The above version proposal above won't be accepted into RubyGems.  However, alpha portions can be appended to versions and mark the gems as "prerelease" right now.  (gem "rake", "0.8.7.drbrain") - @drbrain
 
 My rubygems+github proposal can be considered similar to the namespace proposal in that the "namespace" is contained in the signing keys. - @drbrain

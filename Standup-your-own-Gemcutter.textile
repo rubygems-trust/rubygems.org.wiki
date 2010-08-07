@@ -1,0 +1,9 @@
+Here's what you need to do to get Gemcutter running on your own box somewhere.
+
+h2. Dependencies
+
+You'll need the following packages to get up and running:
+
+h2. Instructions
+
+h2. Other Details

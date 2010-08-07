@@ -10,11 +10,13 @@ h1. Brainstorming
 
 Let's use this section for planning out the features of the site, the API, and how it will look.
 
-h1. API Concepts/Specs
+h2. Site Features
 
-I suggest we go for a RESTful interface.
+* Don't suck.
 
-# __/gems/show/my_gem__ - View the gem "My Gem"
-# __/gems/create__ - Create a new gem (HTTP POST)
+h2. REST API Concepts/Specs
+
+* __/gems/show/my_gem__ - View the gem "My Gem"
+* __/gems/create__ - Create a new gem (HTTP POST)
 
 Obviously we would need some kind of authenticity set up, but I suppose you could work with a session-based system, where the user of the API logs in, and gets given a session key for future requests.

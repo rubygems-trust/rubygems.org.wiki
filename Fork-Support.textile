@@ -103,43 +103,54 @@ Along with this, instead of namespacing gems, the repository becomes the namespa
 ---
 Some thoughts on namespacing versus source
 
-Namespacing:
+h3. Namespacing:
 
-  Install
-  gem install toholio-serialport
-  gem install jeffrafter-serialport
-  gem install serialport
+h4. Install
 
-  Gem Dependencies
-  ...
+<pre>gem install toholio-serialport
+gem install jeffrafter-serialport
+gem install serialport
+</pre>
 
-  Use
-  config.gem "jeffrafter-serialport", :lib => "serialport" #rails
-  gem("jeffrafter-serialport") # is there something I need to worry about here
-  require 'serialport' # which one does it choose
+h4. Gem Dependencies
 
+<pre>...
+</pre>
 
-Different sources (ignoring version differences):
+h4. Use
 
-  Install
-  # Note, you can only have one serialport gem installed at a time (except for version difference), so these just overwrite each other
-  gem install serialport --source=toholio.gemcutter.org
-  gem install serialport --source=jeffrafter.gemcutter.org
-  gem install serialport
+<pre>config.gem "jeffrafter-serialport", :lib => "serialport" #rails
+gem("jeffrafter-serialport") # is there something I need to worry about here
+require 'serialport' # which one does it choose
+</pre>  
 
-  # Confusion will ensue if someone screws up and does something like
-  gem sources --add thoughtbot.gemcutter.org
+h3. Different sources (ignoring version differences):
 
-  Gem Dependencies
-  # rubygems doesn't keep track of where a gem comes from... you can only depend on the name
-  # this is considered an advantage, but will be confusing if you are developing a gem and need both installed
+h4. Install
 
-  Use
-  # rails, but keep in mind it will only *install* the gem from there if it isn't already installed (regardless of source)
-  config.gem "serialport", :source => "toholio.gemcutter.org" 
+<pre># Note, you can only have one serialport gem installed at a time (except for version difference), so these just overwrite each other
+gem install serialport --source=toholio.gemcutter.org
+gem install serialport --source=jeffrafter.gemcutter.org
+gem install serialport
+</pre>
 
-  # as you can only have one serialport gem installed at a time there is no ambiguity here
-  gem("serialport") # is there something I need to worry about here
-  require 'serialport' # which one does it choose
+Confusion will ensue if someone screws up and does something like
+
+<pre>gem sources --add thoughtbot.gemcutter.org
+</pre>
+
+h4. Gem Dependencies
+
+rubygems doesn't keep track of where a gem comes from... you can only depend on the name
+this is considered an advantage, but will be confusing if you are developing a gem and need both installed
+
+h4. Use
+<pre># rails, but keep in mind it will only *install* the gem from there if it isn't already installed (regardless of source)
+config.gem "serialport", :source => "toholio.gemcutter.org" 
+</pre>
+<pre># as you can only have one serialport gem installed at a time there is no ambiguity here
+gem("serialport") # is there something I need to worry about here
+require 'serialport' # which one does it choose
+</pre>
 
 @jeffrafter

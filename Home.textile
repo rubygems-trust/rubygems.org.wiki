@@ -1,17 +1,12 @@
 h1. Motivation
 
-Let's admit it. RubyForge sucks. It's been the same for years, has features we don't need, and is simply not fun to work with. Gemote is the answer to these problems. What's needed for gem hosting done right:
+Let's admit it. RubyForge sucks. It's been the same for years, has features we don't need, and is simply not fun to work with. Gemcutter is the answer to these problems. What's needed for gem hosting done right:
 
 # A community-driven effort so it can be constantly improved
 # A way to browse gems and download them
 # An easy API to access information and upload/publish gems
 
-<blockquote>
-<big>*ge·mot*</big> <small>also ge·mote</small> ("pronounciation":http://www.thefreedictionary.com/gemot)
-n. A public meeting or local judicial assembly in Anglo-Saxon England.
-</blockquote>
-
-The project's name was originally gemesis, coined by "technicalpickles":http://github.com/technicalpickles. It seems that a company exists with the same name and a trademark. Hence, a change was necessary. If you have an idea for a snappier name, let us know!
+The project's name was originally gemesis, coined by "technicalpickles":http://github.com/technicalpickles. It seems that a company exists with the same name and a trademark. Hence, a change was necessary. The project was also called gemote for a day, but gemcutter is a lot snappier.
 
 h1. Brainstorming
 

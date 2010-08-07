@@ -1,1 +1,11 @@
-Welcome to the gemesis wiki!
+h1. Motivation
+
+Let's admit it. RubyForge sucks. It's been the same for years, has features we don't need, and is simply not fun to work with. Gemesis is the answer to these problems. What's needed for gem hosting done right:
+
+# A community-driven effort so it can be constantly improved
+# A way to browse gems and download them
+# An easy API to access information and upload/publish gems
+
+h1. Brainstorming
+
+Let's use this section for planning out the features of the site, the API, and how it will look.

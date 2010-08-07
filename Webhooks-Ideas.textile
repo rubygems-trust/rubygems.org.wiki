@@ -1,6 +1,6 @@
 Got an idea to use with the gem webhook system? List it here!
 
-To get started on one of these, check out the "@gem webhook@ docs":http://rubygems.org/pages/gem_docs#webhook or the "API docs":http://rubygems.org/pages/api_docs#webhook
+To get started on one of these, check out the "@gem webhook@ docs":http://rubygems.org/pages/gem_docs#webhook or the "API docs":http://rubygems.org/pages/api_docs#webhook. If you've got an idea you want to discuss feel free to post on the "Gemcutter mailing list":http://groups.google.com/group/gemcutter or jump into #gemcutter on irc.freenode.net.
 
 h1. Existing Services
 

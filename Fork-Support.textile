@@ -1,4 +1,4 @@
-We're in the process of trying to figure out how to deal with forked or 'namespaced' gems.
+We're in the process of trying to figure out how to deal with forked or 'namespaced' gems. Add your own ideas in, or hop in #gemcutter on Freenode if you're feeling for some more instantaneous feedback.
 
 Some more links/research on this:
 

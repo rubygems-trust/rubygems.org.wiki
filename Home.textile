@@ -6,17 +6,33 @@ Let's admit it. RubyForge sucks. It's been the same for years, has features we d
 # A way to browse gems and download them
 # An easy API to access information and upload/publish gems
 
+<blockquote>
+<big>*ge·mot*</big> <small>also ge·mote</small> ("pronounciation":http://www.thefreedictionary.com/gemot)
+n. A public meeting or local judicial assembly in Anglo-Saxon England.
+</blockquote>
+
+The project's name was originally gemesis, coined by "technicalpickles":http://github.com/technicalpickles. It seems that a company exists with the same name and a trademark. Hence, a change was necessary. If you have an idea for a snappier name, let us know!
+
 h1. Brainstorming
 
 Let's use this section for planning out the features of the site, the API, and how it will look.
 
 h2. Site Features
 
-* Don't suck.
+* Project hosting, limited to:
+** Project description
+** Project page
+** Download gem/tgz per version
+** Hook into GitHub, Lighthouse
+* API driven publishing
 
-h2. REST API Concepts/Specs
+h2. REST API Spec
 
 * __/gems/show/my_gem__ - View the gem "My Gem"
 * __/gems/create__ - Create a new gem (HTTP POST)
 
-Obviously we would need some kind of authenticity set up, but I suppose you could work with a session-based system, where the user of the API logs in, and gets given a session key for future requests.
+h2. Issues
+
+* Determining who is the project owner. RubyForge does this by manually approving all new projects.
+* Saving and storing gem files, and mirroring content
+* Authentication over API. Should be done via a session key

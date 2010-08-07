@@ -1,5 +1,9 @@
 Managing owners for gems sucks right now. Let's fix it. One important note to remember here: the solution should be extensible for subdomains as well.
 
+Related ML posts:
+http://groups.google.com/group/gemcutter/browse_thread/thread/2d758c4f89c7b83b
+http://groups.google.com/group/gemcutter/browse_thread/thread/94ad47ebfcee52a7#
+
 h2. How it works now:
 
 Just a simple has_many through system:

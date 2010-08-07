@@ -1,13 +1,13 @@
 Dates, info, and more on the RubyForge => RubyGems.org transition. Stay tuned! 
 
-h2. Notes
-<br />
-* RubyForge shutdown dates are TBD. Also, the data will all still be there, it will just be moved into a read-only state.
-
 h2. Schedule
 
 * Oct 26 – Announce plans to transition
 * Nov 02 – New hardware ready
 * Nov 05 – Migration of GemCutter app/data to RackSpace; point rubygems.org/gemcutter.org there as well
 * Nov 09 – Point gems.rubyforge.org to RackSpace.  Migrate over accounts, gem namespace ownership.  Disable RubyForge gem index.
+
+h2. Notes
+<br />
+* RubyForge shutdown dates are TBD. Also, the data will all still be there, it will just be moved into a read-only state.
 

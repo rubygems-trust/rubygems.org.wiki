@@ -26,6 +26,13 @@ h2. REST API Spec
 * __/gems/show/my_gem__ - View the gem "My Gem"
 * __/gems/create__ - Create a new gem (HTTP POST)
 
+ - This is not RESTful. In a REST API, the URL is a noun and the HTTP verb is the verb. i.e.:
+
+* POST /gems - create a new gem
+* GET /gems/my_gem - View the gem "My Gem"
+
+- jamesgolick
+
 h2. Issues
 
 * Determining who is the project owner. RubyForge does this by manually approving all new projects.

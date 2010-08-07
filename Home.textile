@@ -10,28 +10,26 @@ The project's name was originally gemesis, coined by "technicalpickles":http://g
 
 h1. Brainstorming
 
-Let's use this section for planning out the features of the site, the API, and how it will look.
+Let's use this section for planning out the features of the site, the API, and how it will look. Don't be afraid to edit and contribute your thoughts/ideas, that's what the wiki is for!
 
 h2. Site Features
 
 * Project hosting, limited to:
 ** Project description
 ** Project page
-** Download gem/tgz per version
+** Download gem/tgz/zip per version
 ** Hook into GitHub, Lighthouse
 * API driven publishing
 
 h2. REST API Spec
 
-* __/gems/show/my_gem__ - View the gem "My Gem"
-* __/gems/create__ - Create a new gem (HTTP POST)
-
- - This is not RESTful. In a REST API, the URL is a noun and the HTTP verb is the verb. i.e.:
-
-* POST /gems - create a new gem
-* GET /gems/my_gem - View the gem "My Gem"
-
-- jamesgolick
+* POST __/gems__ - Create new gem
+* GET __/gems/my_gem__ - View the gem "My Gem"
+* GET __/gems/my_gem.gem__ - Download .gem version
+* GET __/gems/my_gem.tar.gz__ - Download .tar.gz version
+* GET __/gems/my_gem.zip__ - Download .zip version
+* PUT __/gems/my_gem__ - Update gem, be it with new files, description, etc
+* DELETE __/gems/my_gem__ - Delete gem
 
 h2. Issues
 
@@ -55,5 +53,7 @@ h2. Automatic (Github/Gitosis/Gitorious) Gem
 
 # When a Git tag matches the regex v0.0.0  ( /v(\d+\.){2,}\d+./ ) that revision is converted to a gem
 # Maybe a button on the user page "convert now"
+- nofxx
 
-- nofxx (was suppose to edit this right? heh)
+So this would pull down the files and make the server convert them? I'm not sure if I'm cool with this. I'd rather just have the developer do it and then push the gem up. Any other thoughts on this?
+- qrush

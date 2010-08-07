@@ -19,3 +19,7 @@ Run as root: @apt-get install libopenssl-ruby1.8@
 h3. How do I download gems manually?
 
 Click on the "download" link to the right of the gem's name on that gem's page.
+
+h3. How can I run my own Gemcutter?
+
+If you want to set up your own Gemcutter instance, please check out the [[Standup your own Gemcutter]] guide. If you want to hack on the project and add your own contributions, please see the [[Contribution Guidelines]] to get started.

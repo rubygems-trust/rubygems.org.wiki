@@ -31,3 +31,4 @@ h2. Issues
 * Determining who is the project owner. RubyForge does this by manually approving all new projects.
 * Saving and storing gem files, and mirroring content
 * Authentication over API. Should be done via a session key
+** The ability to authenticate over HTTP Basic Auth (via SSL, of course); it follows REST principles and makes API scripting for the client way easier.

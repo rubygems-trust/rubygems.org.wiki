@@ -7,6 +7,9 @@ h2. Notes
 
 h2. Schedule
 
-By November 19: Point gems.rubyforge.org to rubygems.org
+* Oct 26 – Announce plans to transition
+* Nov 02 – New hardware ready
+* Nov 05 – Migration of GemCutter app/data to RackSpace; point rubygems.org/gemcutter.org there as well
+* Nov 09 – Point gems.rubyforge.org to RackSpace.  Migrate over accounts, gem namespace ownership.  Disable RubyForge gem index.
 
-Other dates regarding RubyForge features will be coming soon.
+Other dates regarding RubyForge feature shutdown will be coming soon.

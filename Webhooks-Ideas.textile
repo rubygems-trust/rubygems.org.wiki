@@ -34,4 +34,4 @@ Organize watchlists on different categories or tags, get notified on updates! "B
 h1. Taken Ideas
 
 * <s>Rdoc'r</s>: Automatic RDoc/YARD generation. Hopefully will be implemented by rdoc.info soon!
-* <s>Gemfiler</s> Give the service your @Gemfile@, it will keep it up to date for you and notify you when you should grab new gems. Hopefully will be implemented by "EnvyLabs":http://github.com/envylabs.
+* <s>Gemfiler</s>: Give the service your @Gemfile@, it will keep it up to date for you and notify you when you should grab new gems. Hopefully will be implemented by "EnvyLabs":http://github.com/envylabs.

@@ -38,3 +38,5 @@ Another potential issue which is really worth consideration, is that of encourag
 *qrush*: Alas, I've been against that for the start due to this issue, *@tmm1* can attest to this, being that I went off on a massive rant about it at him a long time ago. Moving forward I think we need to make it easier for people to do the right thing, rather than maintain ease for the wrong thing - but of course, that's what this discussion is about. My point is, I think there's two aspects under discussion, first of all *what is the right way?* and second *how do we help people do it the right way more easily?* -@raggi
 
 I've added "no polymorphism between forks with the same API" to the cons list. - @drnic
+
+The above version proposal above won't be accepted into RubyGems.  However, alpha portions can be appended to versions and mark the gems as "prerelease" right now.  (gem "rake", "0.8.7.drbrain") - @drbrain

@@ -1,11 +1,11 @@
 Dates, info, and more on the RubyForge => RubyGems.org transition. Stay tuned! 
 
-h3. Notes
+h2. Notes
 
 * RubyForge is not getting shut down/taken down. The data will all still be there, it will just be moved into a read-only state soon.
 * Gem hosting off RubyForge will continue to work for the time being, gems will be pushed over to Gemcutter.
 
-h3. Schedule
+h2. Schedule
 
 By November 19: Point gems.rubyforge.org to rubygems.org
 

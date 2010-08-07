@@ -40,3 +40,5 @@ Another potential issue which is really worth consideration, is that of encourag
 I've added "no polymorphism between forks with the same API" to the cons list. - @drnic
 
 The above version proposal above won't be accepted into RubyGems.  However, alpha portions can be appended to versions and mark the gems as "prerelease" right now.  (gem "rake", "0.8.7.drbrain") - @drbrain
+
+My rubygems+github proposal can be considered similar to the namespace proposal in that the "namespace" is contained in the signing keys. - @drbrain

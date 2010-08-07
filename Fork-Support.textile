@@ -65,10 +65,18 @@ Then the dependencies should at least resolve sanely :) @rogerdpack
 
 I recently had a "huge" discussion about this kind of issue with @raggi. I raised an issue for gems to be able to "specify their source for dependencies":http://rubyforge.org/tracker/?func=detail&atid=575&aid=27109&group_id=126 .
 
-I've actually thought some more about it, and "come around" to some extent. The 'source' of the gem is not part of the gem dependency. The 'namespace' (and I use the term namespace to mean any of the above solutions) might be, but the place that the gem was downloaded from (ie source) is not. *rogerdpack*'s suggestion (and mine) certainly seems to be a nice way to go at first, but is not actually correct. What is required is a way to differentiate forked gems and specify a specific fork. I still don't think that a single namespace is a good idea anymore. As *qrush* stated github has opened a new way of thinking and if people want a specific 'namespace' of a gem then specify. If you want the publicly available (normal) version then don't supply a 'namespace'.
+I've actually thought some more about it, and "come around" to some extent. The 'source' of the gem is not part of the gem dependency. The 'namespace' (and I use the term namespace to mean any of the above solutions) might be, but the place that the gem was downloaded from (ie source) is not. *rogerdpack* 's suggestion (and mine) certainly seems to be a nice way to go at first, but is not actually correct (Note: I actually got this idea from rails' `config.gem` syntax, which has also misunderstood the problem). What is required is a way to differentiate forked gems and specify a specific fork. I still don't think that a single namespace is a good idea anymore. As *qrush* stated github has opened a new way of thinking and if people want a specific 'namespace' of a gem then specify. If you want the publicly available (normal) version then don't supply a 'namespace'.
 
-Looks like I might be advocating *namespace*ing ... ;)
+Looks like I might be advocating *namespace* ing ... ;)
 
 Definitely don't want to go back to single 'namespacing' though for sure.
 
 Thanks for opening discussion. @adamsalter
+
+---
+
+The more I think about it the more I like the suggestion "Modify the gemspec to contain a 'namespace' field". If rubyforge (or gemcutter) was to stay the canonical (ie default) gem source, both`gem install activerecord` and `gem install rails/activerecord` would still work. Only gem sources that hosted multiple gem forks would have to change anything in the short term. Similarly for gem dependencies.
+
+Also wanted to point out that one 'sideeffect' of forking (and that we are already seeing currently) is that it becomes quite difficult to debug `require 'activerecord'`. This is not a new problem since potentially any two gems could previously have similar file names, but obviously forking multiplies the problem (a good thing in the long term, but a hassle at the moment ;) With namespacing, `require 'rails/activerecord'` is not adequate for obvious reasons. I not sure the require syntax or functionality should change, but the problem then is how to manage the load paths logically. Otherwise I can forsee multiple gems with multiple namespace dependencies quickly conflicting with each other and causing unforeseen errors. E.g. I have two gems installed 'adamsalter/activerecord' and 'rails/activerecord'. My gem uses a heavily modified version of 'activerecord', the default rails gem requires 'activerecord', does my gem fork break rails?. (Note: that there's nothing stopping this already, namespacing is just bringing the problem to the fore).
+
+@adamsalter

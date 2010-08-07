@@ -2,4 +2,29 @@ From the "Rubinius":http://rubini.us/contribute.html contribution page:
 
 <blockquote>Writing code and participating should be fun, not an exercise in perseverance. Stringent commit polices, for whatever their other qualities may bring, also mean longer turnaround times.</blockquote>
 
-Submit a patch and it's accepted, and you'll get commit access to the repository. Feel free to fork the repository and send a pull request, once it's merged in you'll get added. If not, feel free to bug qrush about it.
+Submit a patch and once it's accepted, and you'll get commit access to the repository. Feel free to fork the repository and send a pull request, once it's merged in you'll get added. If not, feel free to bug "qrush":http://github.com/qrush about it.
+
+h2. Setup
+
+Some things you’ll need to do in order to get this project up and running:
+
+    * Install sinatra. (sudo gem install sinatra)
+    * Install the test gems (sudo rake gems:install RAILS_ENV=test)
+
+For testing/developing the gem, cd into the gem directory. Please keep the code for the gem in there, don’t let it leak out into the Rails app.
+
+Make sure you run rake gemcutter:index:create before running the app on your own machine, this primes the filesystem gem index for local use.
+
+h2. Acceptance
+
+*Contributions WILL NOT be accepted without tests.* If it's a brand new feature, you should have a "Cucumber":http://cukes.info scenario (or several!) as well. If you haven't tested before, start reading up in the test/ directory to see what's going on. If you've got good links regarding TDD or testing in general feel free to add them here!
+
+h2. Branching
+
+For your own development, use the topic branches. Basically, cut each feature into its own branch and send pull requests based off those. On the main repo, branches are used as follows:
+
+@master@: The main development branch. *Always* should be fast-forwardable.
+@staging@: Whatever's currently on http://staging.rubygems.org. Can be moved around as needed.
+@production@: What's currently on http://gemcutter.org. Should be updated when deploys happen from master with @git push origin master:production@
+
+All other topic branches can and should be moved around/rebased on top of the latest master. Make your patches easier to merge and keep the history clean if at all possible.

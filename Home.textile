@@ -4,4 +4,6 @@ p=. !http://gemcutter.org/images/logo.png!
 
 Welcome to the Gemcutter wiki! This space is mostly used for developer/contributor documentation and discussion.
 
-If you're looking for help with gemcutter, "check out the docs!":http://gemcutter.org/pages/docs
+If you're looking for help with gemcutter, start at out [[Help]] page. 
+
+There's also plenty of information regarding using the @gemcutter@ gem and the API on the "site itself.":http://gemcutter.org/pages/docs

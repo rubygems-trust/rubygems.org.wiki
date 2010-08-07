@@ -1,1 +1,7 @@
-Coming soon: Documentation on the API, and more.
+<div style="background: url('http://gemcutter.org/images/top.png') repeat-x; width: 100%; height: 80px; padding-top: 1px;">
+p=. !http://gemcutter.org/images/logo.png!
+</div>
+
+Welcome to the Gemcutter wiki! This space is mostly used for developer/contributor documentation and discussion.
+
+If you're looking for help with gemcutter, "check out the docs!":http://gemcutter.org/pages/docs

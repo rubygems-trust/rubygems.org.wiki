@@ -9,5 +9,5 @@ h2. Schedule
 
 h2. Notes
 <br />
-* RubyForge shutdown dates are TBD. Also, the data will all still be there, it will just be moved into a read-only state.
+* Currently we're thinking about retaining various bits of RubyForge functionality.  We'll put up some more thoughts soon.  In the meantime, none of that will go away.
 

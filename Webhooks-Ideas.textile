@@ -13,11 +13,19 @@ h1. Potential Ideas
 
 h2. README'r
 
+Would pull out all READMEs from existing gems, search them, etc. Not sure if this would be best as a webhook service or as part of the core site, prove me wrong. :)
+
 h2. CHANGELOG'r
+
+Definitely should be a webhook service, could format changelogs and show changes between versions of gems. 
 
 h2. Tarballer/Zipper
 
+Gemcutter is about gems, but sometimes we need to download code as these two formats instead. This service could on the fly create tgz/zip's and provide/cache them for a limited time.
+
 h2. Distributed Tester
+
+Something like "Test Swarm":http://ejohn.org/blog/test-swarm-alpha-open/ or "CPAN Testers":http://cpantesters.org/ for RubyGems. Sign up for your platform/ruby version, make a gem to report back test results to the service, and we could link to it.
 
 h2. Watchlist Extensions
 

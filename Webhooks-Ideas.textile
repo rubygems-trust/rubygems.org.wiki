@@ -4,8 +4,8 @@ To get started on one of these, check out the "@gem webhook@ docs":http://rubyge
 
 h1. Existing Services
 
-"Gem Whisperer":http://gemwhisperer.heroku.com Mobile interface to read the latest gems from RubyGems.org. "Code here.":http://github.com/qrush/gemwhisperer
-"RailsPlugins.org":http://railsplugins.org/ Keeps the community on track about gem compatibility.
+* "Gem Whisperer":http://gemwhisperer.heroku.com Mobile interface to read the latest gems from RubyGems.org. "Code here.":http://github.com/qrush/gemwhisperer
+* "RailsPlugins.org":http://railsplugins.org/ Keeps the community on track about gem compatibility.
 
 (Have one? Add your own!)
 

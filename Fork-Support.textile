@@ -98,3 +98,48 @@ How do folks feel about the approach yum repositories use?  You may have many re
 Along with this, instead of namespacing gems, the repository becomes the namespace.   If I wanted to fork gems and publish them to gemcutter, or any where else I would have *my* repository at repos.gemcutter.org/copiousfreetime and I could have all my forks there. I then give it a higher priority than the gemcutter.org which has a higher priority than rubyforge.org.
 
 @copiousfreetime
+
+
+---
+Some thoughts on namespacing versus source
+
+Namespacing:
+
+  Install
+  gem install toholio-serialport
+  gem install jeffrafter-serialport
+  gem install serialport
+
+  Gem Dependencies
+  ...
+
+  Use
+  config.gem "jeffrafter-serialport", :lib => "serialport" #rails
+  gem("jeffrafter-serialport") # is there something I need to worry about here
+  require 'serialport' # which one does it choose
+
+
+Different sources (ignoring version differences):
+
+  Install
+  # Note, you can only have one serialport gem installed at a time (except for version difference), so these just overwrite each other
+  gem install serialport --source=toholio.gemcutter.org
+  gem install serialport --source=jeffrafter.gemcutter.org
+  gem install serialport
+
+  # Confusion will ensue if someone screws up and does something like
+  gem sources --add thoughtbot.gemcutter.org
+
+  Gem Dependencies
+  # rubygems doesn't keep track of where a gem comes from... you can only depend on the name
+  # this is considered an advantage, but will be confusing if you are developing a gem and need both installed
+
+  Use
+  # rails, but keep in mind it will only *install* the gem from there if it isn't already installed (regardless of source)
+  config.gem "serialport", :source => "toholio.gemcutter.org" 
+
+  # as you can only have one serialport gem installed at a time there is no ambiguity here
+  gem("serialport") # is there something I need to worry about here
+  require 'serialport' # which one does it choose
+
+@jeffrafter

@@ -1,4 +1,6 @@
-Here's what you need to do to get Gemcutter running on your own box somewhere. _(This is without using Capistrano, just getting a copy up and running. Please check config/deploy.rb and modify as you see fit if you want to use it)._
+Here's what you need to do to get Gemcutter running on your own box somewhere, *AS A PRODUCTION APPLICATION*. *Most of these steps aren't necessary to hack on the project!* Check out the [[Contribution Guidelines]] for how to get started developing new features or fixing bugs for the project.
+
+This guide does not use Capistrano, it's just getting a copy up and running. Please check config/deploy.rb and modify as you see fit if you want to use it.
 
 h2. Dependencies
 

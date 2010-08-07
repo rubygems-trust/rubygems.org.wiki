@@ -23,3 +23,7 @@ Evaluating some pros/cons of each solution.
 {background:#ccc}. |_\5. Cons|
 =. |<. Requires modifying Rubygems | | X | X | X |
 =. |<. Cumbersome installation of forks | | | X | |
+
+h2. Opinions
+
+Feel free to add your thoughts below this.

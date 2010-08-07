@@ -1,6 +1,8 @@
-Got an idea to use with the gem webhook system? List it here!
+The gem webhook system allows you to receive information in real time when new gems are pushed on RubyGems.org. Read up more about webhooks and the 'programmable web' "here":http://wiki.webhooks.org/.
 
-To get started on one of these, check out the "@gem webhook@ docs":http://rubygems.org/pages/gem_docs#webhook or the "API docs":http://rubygems.org/pages/api_docs#webhook. If you've got an idea you want to discuss feel free to post on the "Gemcutter mailing list":http://groups.google.com/group/gemcutter or jump into #gemcutter on irc.freenode.net.
+To get started on one of these, check out the "@gem webhook@ docs":http://rubygems.org/pages/gem_docs#webhook or the "API docs":http://rubygems.org/pages/api_docs#webhook.
+
+If you've got an idea you want to discuss feel free to post on the "Gemcutter mailing list":http://groups.google.com/group/gemcutter or jump into #gemcutter on irc.freenode.net.
 
 h1. Existing Services
 
@@ -10,6 +12,8 @@ h1. Existing Services
 (Have one? Add your own!)
 
 h1. Potential Ideas
+
+Got an idea to use with the gem webhook system? List it here!
 
 h2. README'r
 

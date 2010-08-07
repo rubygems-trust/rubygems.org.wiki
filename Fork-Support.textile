@@ -1,0 +1,7 @@
+{background:#aaa}. |_. Options |_. Gem Name |_. Namespace |_. Source |_. Version|
+{background:#ccc}. |_\5. Pros|
+=. |<. Doesn't change workflow for the primary use case | | X | X | |
+=. |<. Ability for gems to specify forks as dependencies | X | X | X | X |
+{background:#ccc}. |_\5. Cons|
+=. |<. Requires modifying Rubygems | | X | X | X |
+=. |<. Cumbersome installation of forks | | | X | |

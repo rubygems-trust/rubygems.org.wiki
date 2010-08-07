@@ -1,4 +1,4 @@
-Dates, info, and more on the RubyForge => RubyGems.org transition. Stay tuned! 
+h1. We are all done with this now.  Good times.
 
 h2. Schedule
 

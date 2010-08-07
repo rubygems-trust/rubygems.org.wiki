@@ -43,3 +43,6 @@ I've added "no polymorphism between forks with the same API" to the cons list. -
 (ii) The above version proposal above won't be accepted into RubyGems.  However, alpha portions can be appended to versions and mark the gems as "prerelease" right now.  (gem "rake", "0.8.7.drbrain") - @drbrain
 
 My rubygems+github proposal can be considered similar to the namespace proposal in that the "namespace" is contained in the signing keys. - @drbrain
+
+My thought is that a dependency can have a 'host' added to it, like s.dependency['gemname', 'version', 'host']
+Then the dependencies should at least resolve sanely :) @rogerdpack

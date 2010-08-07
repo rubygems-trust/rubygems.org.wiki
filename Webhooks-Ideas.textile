@@ -1,0 +1,34 @@
+Got an idea to use with the gem webhook system? List it here!
+
+To get started on one of these, check out the "@gem webhook@ docs":http://rubygems.org/pages/gem_docs#webhook or the "API docs":http://rubygems.org/pages/api_docs#webhook
+
+h1. Existing Services
+
+"Gem Whisperer":http://gemwhisperer.heroku.com Mobile interface to read the latest gems from RubyGems.org. "Code here.":http://github.com/qrush/gemwhisperer
+"RailsPlugins.org":http://railsplugins.org/ Keeps the community on track about gem compatibility.
+
+(Have one? Add your own!)
+
+h1. Potential Ideas
+
+h2. README'r
+
+h2. CHANGELOG'r
+
+h2. Tarballer/Zipper
+
+h2. Distributed Tester
+
+h2. Watchlist Extensions
+
+Organize watchlists on different categories or tags, get notified on updates! "Based on this issue.":http://github.com/rubygems/gemcutter/issues/#issue/162
+
+h1. Taken Ideas
+
+h2. <s>Rdoc'r</s>
+
+Hopefully will be implemented by rdoc.info!
+
+h2. <s>Gemfiler</s>
+
+Give the service your @Gemfile@, it will keep it up to date for you and notify you when you should grab new gems. Hopefully will be implemented by "EnvyLabs":http://github.com/envylabs.

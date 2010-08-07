@@ -1,7 +1,7 @@
 Creating a gem is easy! Just follow these steps:
 
 * Sign up for an account on Gemcutter.
-* Create your gem. Get started with "Jeweler":http://technicalpickles.github.com/jeweler/.
+* Create your gem. Get started with "Jeweler":http://github.com/technicalpickles/jeweler
 * Make sure you're running RubyGems 1.3.3.
 * Install the gemcutter gem with: @gem install gemcutter@
 * Run @gem tumble@ to use Gemcutter as your main RubyGem source.

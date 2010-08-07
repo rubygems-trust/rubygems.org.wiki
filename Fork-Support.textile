@@ -23,9 +23,9 @@ Evaluating some pros/cons of each solution.
 {background:#ccc}. |_\5. Cons|
 =. |<. Requires modifying Rubygems | | X | X | X |
 =. |<. Cumbersome installation of forks | | | X | |
-=. |<. No polymorphism of gems* | X ||||
+=. |<. No polymorphism of gems (i) | X ||||
 
-* If another gem or a Rails app explicitly requires qrush-gemcutter, then only that gem satisfies the dependency rather than any 'gemcutter' fork that supports the same API.
+(i) If another gem or a Rails app explicitly requires qrush-gemcutter, then only that gem satisfies the dependency rather than any 'gemcutter' fork that supports the same API.
 
 h2. Opinions
 

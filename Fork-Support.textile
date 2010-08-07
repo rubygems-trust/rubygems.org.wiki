@@ -1,3 +1,21 @@
+We're in the process of trying to figure out how to deal with forked or 'namespaced' gems. Feel free to add in your opinions here, just sign it (My opinion is ridiculous --qrush or something)
+
+Some more links/research on this:
+
+* "mojombo's proposal for namespaces":http://rubyforge.org/pipermail/rubygems-developers/2009-August/004897.html
+* "drbrain's rubyforge + github proposal":http://blog.segment7.net/articles/2009/02/04/a-rubygems-github-proposal
+
+h2. Options
+
+*Gem Name:* The current way with GitHub Gems. Basically, tack on the 'namespace' onto the gem name but leave everything else as is.
+*Namespace:* Modify the gemspec to contain a 'namespace' field.
+*Source:* Allow users to register a subdomain of gemcutter.org and push forked install gems to that. The root domain remains the trusted/real repository.
+*Version:* Shove the 'namespace' into Gem::Version, so something like @gem 'jekyll', 'qrush-1.0.0'@
+
+h2. The Lineup
+
+Evaluating some pros/cons of each solution.
+
 {background:#aaa}. |_. Options |_. Gem Name |_. Namespace |_. Source |_. Version|
 {background:#ccc}. |_\5. Pros|
 =. |<. Doesn't change workflow for the primary use case | | X | X | |

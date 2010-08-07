@@ -23,6 +23,9 @@ Evaluating some pros/cons of each solution.
 {background:#ccc}. |_\5. Cons|
 =. |<. Requires modifying Rubygems | | X | X | X |
 =. |<. Cumbersome installation of forks | | | X | |
+=. |<. No polymorphism of gems* | X ||||
+
+* If another gem or a Rails app explicitly requires qrush-gemcutter, then only that gem satisfies the dependency rather than any 'gemcutter' fork that supports the same API.
 
 h2. Opinions
 
@@ -33,3 +36,5 @@ Another potential issue which is really worth consideration, is that of encourag
 *raggi*: I'm all for this, but I feel that GitHub has given the Ruby community a new model of development that can't easily be backed out of. The ability to "fork" a gem and publish it seems like a feature that has worked well since gems.github.com started, and if they start preferring to point users towards gemcutter instead we'll need to address this issue somehow. -@qrush
 
 *qrush*: Alas, I've been against that for the start due to this issue, *@tmm1* can attest to this, being that I went off on a massive rant about it at him a long time ago. Moving forward I think we need to make it easier for people to do the right thing, rather than maintain ease for the wrong thing - but of course, that's what this discussion is about. My point is, I think there's two aspects under discussion, first of all *what is the right way?* and second *how do we help people do it the right way more easily?* -@raggi
+
+I've added "no polymorphism between forks with the same API" to the cons list. - @drnic

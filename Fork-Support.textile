@@ -10,7 +10,7 @@ h2. Options
 *Gem Name:* The current way with GitHub Gems. Basically, tack on the 'namespace' onto the gem name but leave everything else as is.
 *Namespace:* Modify the gemspec to contain a 'namespace' field.
 *Source:* Allow users to register a subdomain of gemcutter.org and push forked install gems to that. The root domain remains the trusted/real repository.
-*Version:* Shove the 'namespace' into Gem::Version, so something like @gem 'jekyll', 'qrush-1.0.0'@
+<s>*Version:* Shove the 'namespace' into Gem::Version, so something like @gem 'jekyll', 'qrush-1.0.0'@</s>
 
 h2. The Lineup
 

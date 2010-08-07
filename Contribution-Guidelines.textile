@@ -1,0 +1,6 @@
+From the "Rubinius":http://rubini.us/contribute.html contribution page:
+<blockquote>
+Writing code and participating should be fun, not an exercise in perseverance. Stringent commit polices, for whatever their other qualities may bring, also mean longer turnaround times.
+</blockquote>
+
+Submit a patch and it's accepted, and you'll get commit access to the repository. Feel free to fork the repository and send a pull request, once it's merged in you'll get added. If not, feel free to bug qrush about it.

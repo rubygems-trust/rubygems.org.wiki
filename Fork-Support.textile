@@ -1,4 +1,4 @@
-*We're going with subdomains! "Read more here":http://groups.google.com/group/gemcutter/msg/01883786d8c2a512, and hop in #gemcutter on Freenode or check out "issues":http://github.com/qrush/issues if you want to help with implementing it.*
+*We're going with subdomains! "Read more here":http://groups.google.com/group/gemcutter/msg/01883786d8c2a512, and hop in #gemcutter on Freenode or check out "issues":http://github.com/qrush/gemcutter/issues if you want to help with implementing it.*
 
 We're in the process of trying to figure out how to deal with forked or 'namespaced' gems. Add your own ideas in, or hop in #gemcutter on Freenode if you're feeling for some more instantaneous feedback.
 

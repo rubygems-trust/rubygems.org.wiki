@@ -50,3 +50,10 @@ h2. Submit new gem process
 # Application adds project to list, updating any statistics
 ## ??Application talks to GitHub API? to create Git repository for project??
 # User receives email confirming the project's approval
+
+h2. Automatic (Github/Gitosis/Gitorious) Gem
+
+# When a Git tag matches the regex v0.0.0  ( /v(\d+\.){2,}\d+./ ) that revision is converted to a gem
+# Maybe a button on the user page "convert now"
+
+- nofxx (was suppose to edit this right? heh)

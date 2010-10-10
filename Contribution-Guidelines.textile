@@ -23,15 +23,33 @@ Some things you’ll need to do in order to get this project up and running:
 * Install bundler: @gem install bundler@
 * Install "redis":http://github.com/antirez/redis, *version 2.0 or higher*. If you have homebrew, do @brew install redis -H@.
 * Move into your cloned gemcutter directory if you haven't already: @cd path_to_clone@
+* Gemcutter is configured to use PostgreSQL, for MySQL see below.
 * Install test dependencies: @bundle install vendor/bundler_gems@
 * Setup a database.yml @cp config/database.yml.example config/database.yml@ (double check/update)
 * Create the databases: @rake db:create:all@
+* Run @redis-server@.
 * Update the db schema: @rake db:migrate@
 * Run the tests: @rake@
 
-For testing/developing the gem, cd into the gem directory. Please keep the code for the gem in there, don’t let it leak out into the Rails app.
-
 Make sure you run @rake gemcutter:index:update@ before running the app on your own machine, this primes the filesystem gem index for local use.
+
+* Start the web server: @rails server@ and browse to "localhost:3000":http://localhost:3000
+
+h3. MySQL
+
+* Modify Gemfile to use @mysql@ instead of @pg@
+* If you're running Max OS X Snow Leopard, the MySQL gem will fail to install without configuring it as follows:
+
+```bash
+  bundle config build.mysql --with-mysql-config=/usr/local/mysql/bin/mysql_config
+  export ARCHFLAGS="-arch x86_64"
+```
+
+* Continue setup as above, installing dependencies, setting up database.yml, etc.
+
+h3. Gem
+
+For testing/developing the gem, cd into the gem directory. Please keep the code for the gem in there, don’t let it leak out into the Rails app.
 
 h2. Getting some test data
 

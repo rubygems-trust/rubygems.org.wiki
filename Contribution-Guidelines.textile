@@ -11,7 +11,7 @@ h2. How To Contribute
     * Fork the project
     * Create a topic branch for what you’re working on (@git checkout -b awesome_feature@)
     * Commit away, push that up (@git push your_remote awesome_feature@)
-    * Create a new "GitHub Issue":http://github.com/qrush/gemcutter/issues with the commit, asking for review.
+    * Create a Pull Request for the commit, asking for review.
     * Once it’s accepted, if you want access to the core repository feel free to ask! Otherwise, you can continue to hack away in your own fork.
 
 If you’re looking for things to hack on, please check GitHub Issues. If you’ve found bugs or have feature ideas don’t be afraid to pipe up and ask the "mailing list":http://groups.google.com/group/gemcutter or IRC channel (#gemcutter on irc.freenode.net) about them.

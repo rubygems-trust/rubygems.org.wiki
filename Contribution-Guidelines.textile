@@ -54,21 +54,21 @@ h3. MySQL
 
 * Continue setup as above, installing dependencies, setting up database.yml, etc.
 
-h3. Gem
+h3. Working on the Gem
 
 For testing/developing the gem, cd into the gem directory. Please keep the code for the gem in there, don’t let it leak out into the Rails app.
-
-In order to push a gem to your local installation use a command like the following
-
-```bash
-  RUBYGEMS_HOST=http://localhost:3000 gem push hola-0.0.3.gem 
-```
 
 h2. Getting some test data
 
 A good way to get some test data is to import from a local gem directory.  @gem env@ will tell you where rubygems stores your gems.  Run @rake gemcutter:import:process #{INSTALLATION_DIRECTORY}/cache@  
 
 If you see "Processing 0 gems..." you've probably specified the wrong directory. The proper directory will be full of .gem files.
+
+In order to push a gem to your local installation use a command like the following
+
+```bash
+  RUBYGEMS_HOST=http://localhost:3000 gem push hola-0.0.3.gem 
+```
 
 h2. Acceptance
 

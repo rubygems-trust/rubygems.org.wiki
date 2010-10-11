@@ -1,4 +1,4 @@
-From the "Rubinius":http://rubini.us/contribute.html contribution page:
+From the "Rubinius":http://rubini.us/ contribution page:
 
 <blockquote>Writing code and participating should be fun, not an exercise in perseverance. Stringent commit polices, for whatever their other qualities may bring, also mean longer turnaround times.</blockquote>
 

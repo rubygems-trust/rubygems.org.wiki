@@ -64,7 +64,9 @@ A good way to get some test data is to import from a local gem directory.  @gem 
 
 If you see "Processing 0 gems..." you've probably specified the wrong directory. The proper directory will be full of .gem files.
 
-In order to push a gem to your local installation use a command like the following
+h3. Pushing gems
+
+In order to push a gem to your local installation use a command like the following:
 
 ```bash
   RUBYGEMS_HOST=http://localhost:3000 gem push hola-0.0.3.gem 

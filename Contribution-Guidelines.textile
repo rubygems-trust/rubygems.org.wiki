@@ -8,13 +8,20 @@ Also, if you're hacking on Gemcutter, hop in @#gemcutter@ on @irc.freenode.net@!
 
 h2. How To Contribute
 <br />
-    * Fork the project
-    * Create a topic branch for what you’re working on (@git checkout -b awesome_feature@)
-    * Commit away, push that up (@git push your_remote awesome_feature@)
-    * Create a Pull Request for the commit, asking for review.
-    * Once it’s accepted, if you want access to the core repository feel free to ask! Otherwise, you can continue to hack away in your own fork.
+    * Clone: @git clone git://github.com/rubygems/gemcutter.git@
+    * Create a topic branch: @git checkout -b awesome_feature@
+    * Commit away.
+    * Keep up to date: @git fetch && git rebase origin/master@.
 
-If you’re looking for things to hack on, please check GitHub Issues. If you’ve found bugs or have feature ideas don’t be afraid to pipe up and ask the "mailing list":http://groups.google.com/group/gemcutter or IRC channel (#gemcutter on irc.freenode.net) about them.
+Once you're ready:
+
+    * Fork the project on GitHub
+    * Add your repository as a remote branch: @git remote add your_remote your_repo@
+    * Push up your branch: @git push your_remote awesome_feature@
+    * Create a Pull Request for the topic branch, asking for review.
+    * Once it’s accepted, if you want access to the core repository feel free to ask! Then you can change origin to point to the Read+Write URL: ```git remote set-url origin git@github.com:rubygems/gemcutter.git``` Otherwise, you can continue to hack away in your own fork.
+
+If you’re looking for things to hack on, please check "GitHub Issues":http://github.com/rubygems/gemcutter/issues. If you’ve found bugs or have feature ideas don’t be afraid to pipe up and ask the "mailing list":http://groups.google.com/group/gemcutter or IRC channel (#gemcutter on irc.freenode.net) about them.
 
 h2. Setup
 
@@ -64,7 +71,9 @@ h2. Acceptance
 
 h2. Branching
 
-For your own development, use the topic branches. Basically, cut each feature into its own branch and send pull requests based off those. On the main repo, branches are used as follows:
+For your own development, use the topic branches. Basically, cut each feature into its own branch and send pull requests based off those. 
+
+On the main repo, branches are used as follows:
 
 | Branch | Used for... |
 | @master@ | The main development branch. *Always* should be fast-forwardable. |

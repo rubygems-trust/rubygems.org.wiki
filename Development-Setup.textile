@@ -47,6 +47,12 @@ In order to push a gem to your local installation use a command like the followi
   RUBYGEMS_HOST=http://localhost:3000 gem push hola-0.0.3.gem 
 ```
 
+h2. Database Layout
+
+Courtesy of "Rails ERD":http://rails-erd.rubyforge.org
+
+!http://rails-erd.rubyforge.org/images/gemcutter.png!
+
 h2. Contributing
 
 Be sure to read through the [[Contribution Guidelines]].

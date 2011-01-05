@@ -3,7 +3,7 @@ Some things you’ll need to do in order to get this project up and running:
 * Install bundler: @gem install bundler@
 * Install "redis":http://github.com/antirez/redis, *version 2.0 or higher*. If you have homebrew, do @brew install redis -H@.
 * Move into your cloned gemcutter directory if you haven't already: @cd path_to_clone@
-* Gemcutter is configured to use PostgreSQL (8.4.x), for MySQL see below.
+* Gemcutter is configured to use PostgreSQL (>= 8.4.x), for MySQL see below.
 * Install test dependencies: @bundle install --path vendor/bundler_gems@
 * Setup a database.yml @cp config/database.yml.example config/database.yml@ (double check/update)
 * Create the databases: @rake db:create:all@
@@ -27,7 +27,7 @@ h3. MySQL
 
 * Continue setup as above, installing dependencies, setting up database.yml, etc.
 
-bq. **Warning:** Gem names are case sensitive (eg. @BlueCloth@ vs. @bluecloth@ 2). MySQL has a @utf8_bin@ collation, but it appears that you still need to do @BINARY name = ?@ for searching. It is recommended that you stick to PostgreSQL 8.4.x for development.
+bq. **Warning:** Gem names are case sensitive (eg. @BlueCloth@ vs. @bluecloth@ 2). MySQL has a @utf8_bin@ collation, but it appears that you still need to do @BINARY name = ?@ for searching. It is recommended that you stick to PostgreSQL >= 8.4.x for development.
 
 h3. Working on the Gem
 

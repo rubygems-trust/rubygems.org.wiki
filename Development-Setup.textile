@@ -1,3 +1,7 @@
+This page is for setting up Gemcutter on a local development machine to contribute patches/fixes/awesome stuff. *If you need to host your own gem server, please consider checking out "Geminabox":http://github.com/cwninja/geminabox. It’s a lot simpler than Gemcutter and may suit your organization’s needs better.*
+
+h1. Setup
+
 Some things you’ll need to do in order to get this project up and running:
 
 * Install bundler: @gem install bundler@
@@ -11,10 +15,9 @@ Some things you’ll need to do in order to get this project up and running:
 * Redis should be running already, if not, run @redis-server@.
 * Update the db schema: @rake db:migrate@
 * Run the tests: @rake@
-
-Make sure you run @rake gemcutter:index:update@ before running the app on your own machine, this primes the filesystem gem index for local use.
-
 * Start the web server: @rails server@ and browse to "localhost:3000":http://localhost:3000
+
+*If you need to host gems locally, *you probably don't need to do this!):* Make sure you run @rake gemcutter:index:update@ before running the app on your own machine, this primes the filesystem gem index for local use.
 
 h3. MySQL
 

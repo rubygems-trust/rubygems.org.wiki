@@ -1,1 +1,0 @@
-[[gollum.png|frame|alt=Gollum and his precious wiki]]

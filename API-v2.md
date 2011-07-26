@@ -1,6 +1,6 @@
-We've gone about as far as we can go to make API v1 better without breaking backwards compatibility.
+We've gone about as far as we can go to make API v1 better without breaking backwards compatibility. Compiled here is a non-exhaustive list of changes that will require a version bump.
 
-Here is a non-exhaustive list of changes that will require a version bump:
+# Philosophy
 
 1. **More RESTful.** Despite aspiring to be a RESTful API, some aspects of API v1 show a fundamental misunderstanding of [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). For example, it is redundant to say `DELETE /api/v1/web_hooks/remove` or `DELETE /api/v1/gems/yank`. In v2, you'll be able to simply call the `DELETE` method on the resource `/api/v1/web_hooks` or `/api/v1/gems`. To register a new web hook or gem, simply `POST` to the same resource. To list your existing web hooks or gems, simply `GET` that resource.
 1. **More concise.** Some routes are unnecessarily long, for example `/api/v1/versions/[GEM NAME]-[GEM VERSION]/downloads/search.json`. This hierarchy serves no useful purpose. In v2, all routes should be designed to have no more than two levels of nesting.
@@ -10,3 +10,7 @@ Here is a non-exhaustive list of changes that will require a version bump:
 1. **More semantic.** Parameters (i.e. things that come after the question mark in a `GET` request) should always be optional.
 1. **Pagination.** There should be a consistent pagination scheme that can be applied to any `GET` method that can't return all of its results. I'd recommend adopting the [GitHub v3 pagination scheme](http://developer.github.com/v3/#pagination).
 1. **Better XML.** XML responses should have non-dasherized keys (using underscores instead). This is perfectly valid XML and will make this response format more consistent with JSON and YAML responses.
+
+# Comments
+
+Thoughts? Edit away, it's a wiki for a reason! :) -@qrush

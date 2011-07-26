@@ -14,3 +14,5 @@ We've gone about as far as we can go to make API v1 better without breaking back
 # Comments
 
 Thoughts? Edit away, it's a wiki for a reason! :) -@qrush
+
+In terms of suggestion (1), wouldn't it make more sense to have it be `DELETE /api/v2/web_hooks/[HOOK_NAME]` or `DELETE /api/v2/gems/[GEM_NAME]-[GEM_VERSION]`?  Making them into proper resources. I don't think having lots of parameters passed to an API method is necessarily better than having a multi-segment URL, especially if each segment has some meaning, and each end point is a 'resource'.

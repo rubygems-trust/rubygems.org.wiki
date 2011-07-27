@@ -5,3 +5,5 @@ To solve this issue, we can introduce a simple redirectory process that can run 
 A redirectory would keep metrics about download counts it has served out which rubygems.org would query once in a while to update the primary database.
 
 A simple redirectory is: https://gist.github.com/1110378
+
+Redirectories **do not** solve the .gem mirroring problem as the simple redirect clients to whatever url rubygems.org would have. A .gem mirroring solution might have to be redirectory aware (to clear caches for mirrors that go missing) but that would be added in the future.

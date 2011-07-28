@@ -21,6 +21,6 @@ Thoughts? Edit away, it's a wiki for a reason! :) —**[@qrush](https://github.c
 
 I think something like this: `POST /web_hooks/[HOOK_NAME]` would create a hook for all of your gems.  `DELETE` to that uri would delete it for all your gems. `POST /web_hooks/[HOOK_NAME]/[GEM_NAME]` makes a hook just for that gem, `DELETE` removes it for a gem.  With `GET /web_hooks` giving you a list of all hooks, and `GET /web_hooks/[HOOK_NAME]` giving you specific details (assuming you don't display the full resource in the list on the upper hook.) —**[@namelessjon](https://github.com/namelessjon)**
 
-I'd love to see OPTIONS support and `<link>`s in the XML version (instead of bare IDs). I don't think there are a lot of clients out there right now that would benefit from either, but the RESTafarians of the world really emphasize both. I bet if we build it, people will build clients to take advantage, and that could really improve the state of Ruby + REST. —**[@jamesarosen](https://github.com/jamesarosen)**
+> I'd love to see OPTIONS support and `<link>`s in the XML version (instead of bare IDs). I don't think there are a lot of clients out there right now that would benefit from either, but the RESTafarians of the world really emphasize both. I bet if we build it, people will build clients to take advantage, and that could really improve the state of Ruby + REST. —**[@jamesarosen](https://github.com/jamesarosen)**
 
-> I am in complete agreement and plan to implement both of the features you've proposed! —**[@sferik](https://github.com/sferik)**
+I am in complete agreement and plan to implement both of the features you've proposed! —**[@sferik](https://github.com/sferik)**

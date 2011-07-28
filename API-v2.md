@@ -13,8 +13,12 @@ We've gone about as far as we can go to make API v1 better without breaking back
 
 # Comments
 
-Thoughts? Edit away, it's a wiki for a reason! :) -@qrush
+Thoughts? Edit away, it's a wiki for a reason! :) —**[@qrush](https://github.com/qrush)**
 
-In terms of suggestion (1), wouldn't it make more sense to have it be `DELETE /api/v2/web_hooks/[HOOK_NAME]` or `DELETE /api/v2/gems/[GEM_NAME]-[GEM_VERSION]`?  Making them into proper resources. I don't think having lots of parameters passed to an API method is necessarily better than having a multi-segment URL, especially if each segment has some meaning, and each end point is a 'resource'. @namelessjon
+> In terms of suggestion (1), wouldn't it make more sense to have it be `DELETE /api/v2/web_hooks/[HOOK_NAME]` or `DELETE /api/v2/gems/[GEM_NAME]-[GEM_VERSION]`?  Making them into proper resources. I don't think having lots of parameters passed to an API method is necessarily better than having a multi-segment URL, especially if each segment has some meaning, and each end point is a 'resource'. —**[@namelessjon](https://github.com/namelessjon)**
 
-I'd love to see OPTIONS support and `<link>`s in the XML version (instead of bare IDs). I don't think there are a lot of clients out there right now that would benefit from either, but the RESTafarians of the world really emphasize both. I bet if we build it, people will build clients to take advantage, and that could really improve the state of Ruby + REST. -@jamesarosen
+I definitely understand where you're coming from. Let's take web hooks as an example. Today, you can pass `*` instead of a gem name to make the hook apply globally, to all your gems. Given that we need to maintain this functionality (but ideally without the `*`), I think it makes sense to think of the resource as "the list of all your webhooks" to which you can add (`POST`) or subtract (`DELETE`). If you want to operate on a more granular basis, you can pass an optional `gem_name` parameter (see 6 above). How would you handle this specific case in your scheme? —**[@sferik](https://github.com/sferik)**
+
+> I'd love to see OPTIONS support and `<link>`s in the XML version (instead of bare IDs). I don't think there are a lot of clients out there right now that would benefit from either, but the RESTafarians of the world really emphasize both. I bet if we build it, people will build clients to take advantage, and that could really improve the state of Ruby + REST. —**[@jamesarosen](https://github.com/jamesarosen)**
+
+I am in complete agreement and plan to implement both of the features you've proposed! —**[@sferik](https://github.com/sferik)**

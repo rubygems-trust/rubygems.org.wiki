@@ -1,6 +1,6 @@
 Having trouble with Gemcutter? Look no further! If you're having trouble migrating gems please email nick@gemcutter.org or hop in #gemcutter on irc.freenode.net and we'll figure it out. 
 
-As for other problems, if you've found a bug please post it at "Issues":http://github.com/rubygems/gemcutter/issues. For general questions about the service, there's a "mailing list":http://groups.google.com/group/gemcutter. Also, check out the "FAQ":http://gemcutter.org/pages/faq too.
+As for other problems, if you've found a bug please post it at "Issues":http://github.com/rubygems/rubygems.org/issues. For general questions about the service, there's a "mailing list":http://groups.google.com/group/gemcutter. Also, check out the "FAQ":http://gemcutter.org/pages/faq too.
 
 h2. Common Problems
 

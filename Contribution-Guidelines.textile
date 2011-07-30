@@ -8,7 +8,7 @@ Also, if you're hacking on Gemcutter, hop in @#rubygems@ on @irc.freenode.net@! 
 
 h2. How To Contribute
 
-    * Clone: @git clone git://github.com/rubygems/gemcutter.git@
+    * Clone: @git clone git://github.com/rubygems/rubygems.org.git@
     * Get *[[Setup|development setup]]*
     * Create a topic branch: @git checkout -b awesome_feature@
     * Commit away.
@@ -23,9 +23,9 @@ Once you're ready:
 
 Once it’s accepted:
 
-    * If you want access to the core repository feel free to ask! Then you can change origin to point to the Read+Write URL: ```git remote set-url origin git@github.com:rubygems/gemcutter.git``` Otherwise, you can continue to hack away in your own fork.
+    * If you want access to the core repository feel free to ask! Then you can change origin to point to the Read+Write URL: ```git remote set-url origin git@github.com:rubygems/rubygems.org.git``` Otherwise, you can continue to hack away in your own fork.
 
-If you’re looking for things to hack on, please check "GitHub Issues":http://github.com/rubygems/gemcutter/issues. If you’ve found bugs or have feature ideas don’t be afraid to pipe up and ask the "mailing list":http://groups.google.com/group/gemcutter or IRC channel (#gemcutter on irc.freenode.net) about them.
+If you’re looking for things to hack on, please check "GitHub Issues":http://github.com/rubygems/rubygems.org/issues. If you’ve found bugs or have feature ideas don’t be afraid to pipe up and ask the "mailing list":http://groups.google.com/group/gemcutter or IRC channel (#gemcutter on irc.freenode.net) about them.
 
 h2. Acceptance
 

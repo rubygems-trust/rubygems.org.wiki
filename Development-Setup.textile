@@ -1,4 +1,4 @@
-This page is for setting up Gemcutter on a local development machine to contribute patches/fixes/awesome stuff. *If you need to host your own gem server, please consider checking out "Geminabox":http://github.com/cwninja/geminabox. It’s a lot simpler than Gemcutter and may suit your organization’s needs better.*
+This page is for setting up Rubygems on a local development machine to contribute patches/fixes/awesome stuff. *If you need to host your own gem server, please consider checking out "Geminabox":http://github.com/cwninja/geminabox. It’s a lot simpler than Rubygems and may suit your organization’s needs better.*
 
 h1. Setup
 
@@ -7,9 +7,9 @@ Some things you’ll need to do in order to get this project up and running:
 * Use Ruby 1.8.7
 * Install bundler: @gem install bundler@
 * Install "redis":http://github.com/antirez/redis, *version 2.0 or higher*. If you have homebrew, do @brew install redis -H@.
-* Clone the repo: @git clone git://github.com/rubygems/gemcutter@
-* Move into your cloned gemcutter directory if you haven't already: @cd gemcutter@
-* Gemcutter is configured to use PostgreSQL (>= 8.4.x), for MySQL see below. Install with: @brew install postgres@
+* Clone the repo: @git clone git://github.com/rubygems/rubygems.org@
+* Move into your cloned rubygems directory if you haven't already: @cd rubygems.org@
+* Rubygems is configured to use PostgreSQL (>= 8.4.x), for MySQL see below. Install with: @brew install postgres@
 * Install dependencies: @bundle --local@
 * Setup a database.yml @cp config/database.yml.example config/database.yml@ (double check/update)
 * Create the databases: @rake db:create:all@

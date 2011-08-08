@@ -70,7 +70,7 @@ h2. Database Layout
 
 Courtesy of "Rails ERD":http://rails-erd.rubyforge.org
 
-!http://rails-erd.rubyforge.org/images/gemcutter.png!
+!https://github.com/rubygems/rubygems.org/raw/master/erd.png!
 
 h2. Contributing
 

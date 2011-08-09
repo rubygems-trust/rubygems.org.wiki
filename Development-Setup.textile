@@ -41,7 +41,7 @@ h3. MySQL2
 * Add @mysql2@ gem to your Gemfile:
 
 ``` ruby
-  gem "mysql2", "~> 0.2.7"
+  gem "mysql2", "~> 0.2.11" # Actually, you can use any 0.2.x version
 ```
 
 * Run @bundle install@ command

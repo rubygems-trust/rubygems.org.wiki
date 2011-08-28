@@ -27,4 +27,6 @@ I am in complete agreement and plan to implement both of the features you've pro
 
 It might be nice to be able to specify the API version as a header (X-API-Version) instead of in the URL. -**[@wycats](https://github.com/wycats)**
 
+> I disagree. Now, instead of just running a simple GET request passing just the URL (with, say `open()` (`'open-url'`)) you need to add code to provide headers as well. -**[@dvyjones](https://github.com/dvyjones)**
+
 It would be great to support CORS in addition to JSON-P. Check out the CORS Rack middleware: https://github.com/cyu/rack-cors. -**[@wycats](https://github.com/wycats)**

@@ -24,3 +24,5 @@ I think something like this: `POST /web_hooks/[HOOK_NAME]` would create a hook f
 > I'd love to see OPTIONS support and `<link>`s in the XML version (instead of bare IDs). I don't think there are a lot of clients out there right now that would benefit from either, but the RESTafarians of the world really emphasize both. I bet if we build it, people will build clients to take advantage, and that could really improve the state of Ruby + REST. —**[@jamesarosen](https://github.com/jamesarosen)**
 
 I am in complete agreement and plan to implement both of the features you've proposed, following the advice of [Steve Klabnik](http://timelessrepo.com/haters-gonna-hateoas). —**[@sferik](https://github.com/sferik)**
+
+It might be nice to be able to specify the API version as a header (X-API-Version) instead of in the URL. -**[@wycats](https://github.com/wycats)**

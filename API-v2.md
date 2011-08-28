@@ -26,3 +26,5 @@ I think something like this: `POST /web_hooks/[HOOK_NAME]` would create a hook f
 I am in complete agreement and plan to implement both of the features you've proposed, following the advice of [Steve Klabnik](http://timelessrepo.com/haters-gonna-hateoas). —**[@sferik](https://github.com/sferik)**
 
 It might be nice to be able to specify the API version as a header (X-API-Version) instead of in the URL. -**[@wycats](https://github.com/wycats)**
+
+It would be great to support CORS in addition to JSON-P. Check out the CORS Rack middleware: https://github.com/cyu/rack-cors. -**[@wycats](https://github.com/wycats)**

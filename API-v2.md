@@ -9,7 +9,7 @@ We've gone about as far as we can go to make API v1 better without breaking back
 5. **More secure.** Any methods that require authentication should *only* be accessible over HTTPS.
 6. **More semantic.** Parameters (i.e. things that come after the question mark in a `GET` request) should always be optional.
 7. **Pagination.** There should be a consistent pagination scheme that can be applied to any `GET` method that can't return all of its results. I'd recommend adopting the [GitHub v3 pagination scheme](http://developer.github.com/v3/#pagination).
-8. **Better XML.** XML responses should have non-dasherized keys (using underscores instead). This is perfectly valid XML and will make this response format more consistent with JSON and YAML responses.
+8. **Better XML.** XML responses should have non-dasherized keys (using underscores instead). This is perfectly valid XML and will make this response format more consistent with JSON and YAML responses. All API responses should return data structures that can be valid XML. There is currently one api call that can't return valid XML, https://rubygems.org/api/v1/versions/coulda-0.6.3/downloads/search.json, since it's a hash with dates as keys.
 
 # Comments
 

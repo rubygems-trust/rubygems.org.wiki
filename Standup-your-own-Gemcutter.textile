@@ -21,7 +21,7 @@ h2. Instructions
 1) Clone the repo and get the app setup:
 
 <pre>
-git clone git://github.com/rubygems/gemcutter
+git clone git://github.com/rubygems/rubygems.org
 cp config/database.yml.example config/database.yml
 vim config/database.yml # Fill in your db settings for the production env!
 bundle install vendor/bundler_gems

@@ -4,7 +4,7 @@ From the "Rubinius":http://rubini.us/ contribution page:
 
 Submit a patch and once it's accepted, you'll get commit access to the repository. Feel free to fork the repository and send a pull request, once it's merged in you'll get added. If not, feel free to bug "qrush":http://github.com/qrush about it.
 
-Also, if you're hacking on Gemcutter, hop in @#rubygems@ on @irc.freenode.net@! Chances are some else will be around to answer questions or bounce ideas off of.
+Also, if you're hacking on Gemcutter, hop in @#rubygems@ on @irc.freenode.net@! Chances are someone else will be around to answer questions or bounce ideas off of.
 
 h2. How To Contribute
 

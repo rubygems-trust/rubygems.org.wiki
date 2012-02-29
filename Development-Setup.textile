@@ -6,7 +6,7 @@ Some things you’ll need to do in order to get this project up and running:
 
 * Use Ruby 1.9.3
 * Install bundler: @gem install bundler@
-* Install "redis":http://github.com/antirez/redis, *version 2.0 or higher*. If you have homebrew, do @brew install redis -H@.
+* Install "redis":http://github.com/antirez/redis, *version 2.0 or higher*. If you have homebrew, do @brew install redis -H@, if you use macports, do @sudo port install redis@.
 * Clone the repo: @git clone git://github.com/rubygems/rubygems.org@
 * Move into your cloned rubygems directory if you haven't already: @cd rubygems.org@
 * Rubygems is configured to use PostgreSQL (>= 8.4.x), for MySQL see below. Install with: @brew install postgres@

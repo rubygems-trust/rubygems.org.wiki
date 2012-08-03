@@ -10,13 +10,9 @@ Some things you’ll need to do in order to get this project up and running:
 * Clone the repo: @git clone git://github.com/rubygems/rubygems.org@
 * Move into your cloned rubygems directory if you haven't already: @cd rubygems.org@
 * Rubygems is configured to use PostgreSQL (>= 8.4.x), for MySQL see below. Install with: @brew install postgres@
-* Install dependencies: @bundle --local@
-* Setup a database.yml @cp config/database.yml.example config/database.yml@ (double check/update)
-* Create the databases: @rake db:create:all@
-* Redis should be running already, if not, run @redis-server@.
-* Update the db schema: @rake db:migrate@
-* Run the tests: @rake@
-* Start the web server: @rails server@ and browse to "localhost:3000":http://localhost:3000
+* Get set up: @./script/setup@
+* Run the tests: @rake@ 
+* Start the web server: @rails server@ and browse to "localhost:3000":http://localhost:3000 or use [Pow](http://pow.cx) !
 
 *If you need to host gems locally, *you probably don't need to do this!):* Make sure you run @rake gemcutter:index:update@ before running the app on your own machine, this primes the filesystem gem index for local use.
 

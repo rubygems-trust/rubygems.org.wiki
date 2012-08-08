@@ -12,7 +12,7 @@ Some things you’ll need to do in order to get this project up and running:
 * Rubygems is configured to use PostgreSQL (>= 8.4.x), for MySQL see below. Install with: @brew install postgres@
 * Get set up: @./script/setup@
 * Run the tests: @rake@ 
-* Start the web server: @rails server@ and browse to "localhost:3000":http://localhost:3000 or use [Pow](http://pow.cx) !
+* Start the web server: @rails server@ and browse to "localhost:3000":http://localhost:3000 or use "Pow":http://pow.cx !
 
 *If you need to host gems locally, *you probably don't need to do this!):* Make sure you run @rake gemcutter:index:update@ before running the app on your own machine, this primes the filesystem gem index for local use.
 

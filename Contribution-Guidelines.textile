@@ -41,5 +41,5 @@ On the main repo, branches are used as follows:
 | Branch | Used for... |
 | @master@ | The main development branch. *Always* should be fast-forwardable. |
 | @staging@ | Whatever's currently on http://staging.rubygems.org. Can be moved around as needed to test out new features/fixes. If you want to test out your changes on our staging server, bug qrush and you can play around there. |
-| @production@ | What's currently on http://gemcutter.org. Should be updated when deploys happen from master with @git push origin master:production@ |
+| @production@ | What's currently on http://rubygems.org. Should be updated when deploys happen from master with @git push origin master:production@ |
 | Topic branches | Individual features/fixes. These should be moved around/rebased on top of the latest master before submitting. Makes your patches easier to merge and keep the history clean if at all possible. |

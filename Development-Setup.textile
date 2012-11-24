@@ -29,6 +29,12 @@ Some things you’ll need to do in order to get this project up and running:
 * If you need the index available - needed when working in conjunction with "bundler-api":http://github.com/rubygems/bundler-api - then run @gemcutter:index:update@. This primes the filesystem gem index for local use.
 * Start the web server: @rails server@ and browse to "localhost:3000":http://localhost:3000 or use "Pow":http://pow.cx !
 
+*Pushing gems*
+* In order to push a gem to your local installation use a command like the following:
+```bash
+  RUBYGEMS_HOST=http://localhost:3000 gem push hola-0.0.3.gem 
+```
+
 h3. MySQL
 
 * Modify Gemfile to use @mysql@ instead of @pg@
@@ -66,14 +72,6 @@ h2. Getting some test data
 A good way to get some test data is to import from a local gem directory.  @gem env@ will tell you where rubygems stores your gems.  Run @rake gemcutter:import:process #{INSTALLATION_DIRECTORY}/cache@  
 
 If you see "Processing 0 gems..." you've probably specified the wrong directory. The proper directory will be full of .gem files.
-
-h3. Pushing gems
-
-In order to push a gem to your local installation use a command like the following:
-
-```bash
-  RUBYGEMS_HOST=http://localhost:3000 gem push hola-0.0.3.gem 
-```
 
 h2. Database Layout
 

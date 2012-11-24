@@ -25,7 +25,7 @@ Some things you’ll need to do in order to get this project up and running:
 *Developing on rubygems.org:*
 * Set the REDISTOGO_URL environment variable. For example: @REDISTOGO_URL="redis://localhost:6379"@
 * Import gems if you want to seed the database. @rake gemcutter:import:process PATHTO_GEMS/cache@ 
-  - To import a small set of gems (rather than all you have installed) you can point the import process to any gems cache directory, like a very small `rvm` gemset for instance._
+  - _To import a small set of gems (rather than all you have installed) you can point the import process to any gems cache directory, like a very small `rvm` gemset for instance._
 * If you need the index available - needed when working in conjunction with "bundler-api":http://github.com/rubygems/bundler-api - then run @gemcutter:index:update@. This primes the filesystem gem index for local use.
 * Start the web server: @rails server@ and browse to "localhost:3000":http://localhost:3000 or use "Pow":http://pow.cx !
 

@@ -15,7 +15,8 @@ Some things you’ll need to do in order to get this project up and running:
 * Move into your cloned rubygems directory if you haven't already: @cd rubygems.org@
 
 *Setup the database:*
-* Get set up: @./script/setup@ (you may need to manually run the database rake tasks: @rake db:create:all db:drop:all db:setup db:test:prepare --trace@
+* Get set up: @./script/setup@
+* Run the database rake tasks if needed: @rake db:create:all db:drop:all db:setup db:test:prepare --trace@
 
 *Running tests:*
 * Start redis: @redis-server@ _(The test environment expects Redis to be available via a unix socket)_

@@ -38,7 +38,7 @@ Disadvantages:
 
 * Existing tools are mostly Unix only
   * [Gpg4Win](http://www.gpg4win.org/) (Windows) and [GPG Tools](https://www.gpgtools.org/) (OS X)
-* Required a Ruby library for it to be adopted
+* If a system-level GPG library is not bundled with Ruby or RubyGems, a pure-Ruby implementation of OpenPGP would be required, which would be non-trivial to vet as secure
 * Not installed by default on Windows and OS X
 
 Notes:

@@ -2,8 +2,4 @@
 p=. !http://rubygems.org/images/logo.png!
 </div>
 
-Welcome to the RubyGems.org wiki! This space is mostly used for developer/contributor documentation and discussion.
-
-If you're looking for help with RubyGems.org, start at out [[Help]] page. 
-
-There's also plenty of information about RubyGems and the RubyGems.org API in the "guides":http://gemcutter.org/pages/docs.
+Greetings! This is a fork of "rubygems.org":https://github.com/rubygems/rubygems.org for the discussion and implementation of cryptographic signing of RubyGems. To get started, see the [[Overview]].

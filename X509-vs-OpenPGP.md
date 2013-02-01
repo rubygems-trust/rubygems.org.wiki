@@ -28,7 +28,8 @@ A better solution would be to store signatures and public keys in a separate loc
 
 **Note**: when I talk about storing signatures and the likes inside a Gem I'm talking about the following file structure:
 
-    . example-1.0.0.gem
+    . 
+    |_ example-1.0.0.gem
       |_ data.tar.gz
       | |_ example-1.0.0.gem.sig
       |

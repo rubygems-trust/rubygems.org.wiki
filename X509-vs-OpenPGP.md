@@ -41,6 +41,10 @@ Disadvantages:
 * Required a Ruby library for it to be adopted
 * Not installed by default on Windows and OS X
 
+Notes:
+
+* Available implementation (though a partial one): https://github.com/singpolyma/openpgp
+
 ## Fallbacks
 
 Whatever the solution, there should be a fall-back in case the requirements for the verification process can not be met (e.g. OpenSSL is not installed). When this is the case the user should be notified that Gem signing is not enabled due to missing dependencies.

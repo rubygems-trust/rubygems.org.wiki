@@ -11,6 +11,7 @@ Disadvantages:
 
 * Probably requires more work to set up a proper infrastructure
 * Is OpenSSL always available and does it work on Windows?
+  * [win32openssl](http://slproweb.com/products/Win32OpenSSL.html)
 
 ## OpenPGP
 

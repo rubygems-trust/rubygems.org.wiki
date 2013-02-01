@@ -10,6 +10,11 @@ Regardless of the solution the following things are required:
 * It should be commonly available *or* easy to install if it's not
 * It should work on the common OS' such as as Mac OS X, Windows and the various Linux distributions
 
+## Existing Resources
+
+* Discussion on the Rubygems mailing list from 2011: http://rubyforge.org/pipermail/rubygems-developers/2011-May/006598.html
+* Proof of concept plugin for Rubygems that uses GPG (by shelling out): https://github.com/grant-olson/rubygems-openpgp
+
 ## X509
 
 Advantages:

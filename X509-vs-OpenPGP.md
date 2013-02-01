@@ -40,6 +40,8 @@ When downloading a Gem you should assume it's a bomb waiting to explode, you don
 
 **Update**: apparently I (Yorick) am overly paranoid so take the above statement with a grain of salt.
 
+Note that signatures are stored outside data.tar.gz and metadata.gz in the current implementation:  https://github.com/rubygems/rubygems/blob/master/lib/rubygems/package/tar_writer.rb#L157-L186
+
 ## X509
 
 * Wikipedia article: https://en.wikipedia.org/wiki/X.509

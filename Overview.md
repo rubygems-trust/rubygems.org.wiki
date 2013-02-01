@@ -7,7 +7,7 @@
 ## Bonus goals
 
 * Be able to verify the identity of the gem owner
-* Be able to verify if gem pulled from ruby/gems.org was actually built by the gem owner
+* Be able to verify if gem pulled from rubygems.org was actually built by the gem owner
 * Ability to trust multiple CAs (use case - local gem server, alternative gem repositories)
 
 ## Constraints

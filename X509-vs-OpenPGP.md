@@ -10,6 +10,12 @@ Regardless of the solution the following things are required:
 * It should be commonly available *or* easy to install if it's not
 * It should work on the common OS' such as as Mac OS X, Windows and the various Linux distributions
 
+## Misconceptions
+
+A common misconception seems to be that it's a good idea to distribute signing related information (e.g. the public key) in a Gem itself. Using such a system is not a very good idea since it introduces a circular dependency: to verify an unverified Gem you must first unpack it, then verify it. Because one should assume that unpacking a Gem can potentially lead to your system going boom this isn't a very good solution.
+
+A better solution would be to store signatures and public keys in a separate location (e.g. a separate API). Preferably also on a different server that is isolated and well secured. The RubyGems CLI would provide the means for retrieving and using this information.
+
 ## Existing Resources
 
 * Discussion on the Rubygems mailing list from 2011: http://rubyforge.org/pipermail/rubygems-developers/2011-May/006598.html

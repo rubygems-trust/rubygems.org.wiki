@@ -31,6 +31,7 @@ A better solution would be to store signatures and public keys in a separate loc
     . example-1.0.0.gem
       |_ data.tar.gz
       | |_ example-1.0.0.gem.sig
+      |
       |_ metadata.tar.gz
 
 When downloading a Gem you should assume it's a bomb waiting to explode, you don't want to even touch it until you're absolutely sure it's safe. The structure above would make this impossible.

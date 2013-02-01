@@ -62,6 +62,7 @@ Advantages:
 
 * Existing infrastructure (key servers) is extremely easy to use.
 * Existing set of tools and proper documentation
+* Distributed: people can verify and sign each others keys and public keys can be distributed amongst key servers easily
 
 Disadvantages:
 

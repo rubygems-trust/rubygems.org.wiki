@@ -23,11 +23,9 @@
 
 ## Proposal: Chained Trust Model
 
-* Rubygems.org acts as a certificate authority
-* CA signs developer’s certificates
-* CA can revoke developer certificates
-* Gems signed with developer certificates
-* Root CA kept offline
+Rubygems.org (or another delegated organisation) acts as a certificate authority and manages a chain of trust using x509 certificates (or similar) which are used by developers to sign gems.
+
+See [chain of trust page here](https://github.com/rubygems-trust/rubygems.org/wiki/Chain-of-Trust-Model).
 
 ## We should look at 
 

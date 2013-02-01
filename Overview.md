@@ -27,7 +27,7 @@ See [[X509 vs OpenPGP]] for information about the various advantages/disadvantag
 
 Rubygems.org (or another delegated organisation) acts as a certificate authority and manages a chain of trust using x509 certificates (or similar) which are used by developers to sign gems.
 
-See [chain of trust page here](https://github.com/rubygems-trust/rubygems.org/wiki/Chain-of-Trust-Model).
+Read more about the [[Chain of Trust Model]].
 
 ## We should look at 
 

@@ -39,8 +39,8 @@ When downloading a Gem you should assume it's a bomb waiting to explode, you don
 
 ## X509
 
-Wikipedia article: https://en.wikipedia.org/wiki/X.509
-RFC: http://tools.ietf.org/html/rfc2510 (there are multiple ones)
+* Wikipedia article: https://en.wikipedia.org/wiki/X.509
+* RFC: http://tools.ietf.org/html/rfc2510 (there are multiple ones)
 
 Advantages:
 
@@ -61,8 +61,8 @@ Notes:
 
 ## OpenPGP
 
-Wikipedia article: https://en.wikipedia.org/wiki/Pretty_Good_Privacy
-RFC: https://tools.ietf.org/html/rfc4880
+* Wikipedia article: https://en.wikipedia.org/wiki/Pretty_Good_Privacy
+* RFC: https://tools.ietf.org/html/rfc4880
 
 Advantages:
 

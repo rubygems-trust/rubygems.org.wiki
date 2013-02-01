@@ -35,7 +35,7 @@ A better solution would be to store signatures and public keys in a separate loc
       |
       |_ metadata.tar.gz
 
-When downloading a Gem you should assume it's a bomb waiting to explode, you don't want to even touch it until you're absolutely sure it's safe. The structure above would make this impossible.
+When downloading a Gem you should assume it's a bomb waiting to explode, you don't want to even touch it until you're absolutely sure it's safe. The structure above would make this impossible as you first have to extract the Gem in order to be able to verify it.
 
 ## X509
 

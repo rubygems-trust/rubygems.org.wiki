@@ -1,6 +1,14 @@
 This page discusses the various advantages/disadvantages of using X509 or
 OpenPGP for signing in Rubygems.
 
+## Requirements
+
+Regardless of the solution the following things are required:
+
+* It should work on the various Ruby implementations such as MRI, Jruby, Rubinius, etc
+* It should be easy to set up, a developer should be able to get started in 10-15 minutes
+* It should be commonly available *or* easy to install if it's not
+
 ## X509
 
 Advantages:

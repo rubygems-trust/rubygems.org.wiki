@@ -25,7 +25,7 @@ Disadvantages:
 Notes:
 
 * Maven uses X509: http://mrhaki.blogspot.com/2009/05/development-jar-signing-in-maven.html
-* Available on Jruby by installing `jruby-openssl`
+* Available on Jruby by installing `jruby-openssl`, see https://github.com/jruby/jruby/tree/master/gems/jruby-openssl for more information
 
 ## OpenPGP
 

@@ -48,6 +48,7 @@ Disadvantages:
 * Probably requires more work to set up a proper infrastructure
 * Is OpenSSL always available and does it work on Windows?
   * [win32openssl](http://slproweb.com/products/Win32OpenSSL.html)
+* Not distributed: people need to trust/sign a single CA (RubyGems in this case) similar to how it works with SSL certificates
 
 Notes:
 

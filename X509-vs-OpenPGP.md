@@ -14,6 +14,7 @@ Regardless of the solution the following things are required:
 
 * Discussion on the Rubygems mailing list from 2011: http://rubyforge.org/pipermail/rubygems-developers/2011-May/006598.html
 * Proof of concept plugin for Rubygems that uses GPG (by shelling out): https://github.com/grant-olson/rubygems-openpgp
+* Information about signing jar files: http://docs.oracle.com/javase/tutorial/deployment/jar/signing.html
 
 ## Misconceptions
 
@@ -24,6 +25,15 @@ A better solution would be to store signatures and public keys in a separate loc
     $ gem sign example-1.0.0.gem ./signatures/example-1.0.0.gem.sig
     $ gem push example-1.0.0.gem --signature=./signatures/example-1.0.0.gem.sig
     Pushing example-1.0.0.gem with the provided signature...
+
+**Note**: when I talk about storing signatures and the likes inside a Gem I'm talking about the following file structure:
+
+    . example-1.0.0.gem
+      |_ data.tar.gz
+      | |_ example-1.0.0.gem.sig
+      |_ metadata.tar.gz
+
+When downloading a Gem you should assume it's a bomb waiting to explode, you don't want to even touch it until you're absolutely sure it's safe. The structure above would make this impossible.
 
 ## X509
 

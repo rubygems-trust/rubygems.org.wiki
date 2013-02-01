@@ -22,6 +22,10 @@ Disadvantages:
 * Is OpenSSL always available and does it work on Windows?
   * [win32openssl](http://slproweb.com/products/Win32OpenSSL.html)
 
+Notes:
+
+* Maven uses X509: http://mrhaki.blogspot.com/2009/05/development-jar-signing-in-maven.html
+
 ## OpenPGP
 
 Advantages:

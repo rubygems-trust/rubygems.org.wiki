@@ -82,7 +82,7 @@ Disadvantages:
 Notes:
 
 * Available implementation (though a partial one): https://github.com/singpolyma/openpgp
-* Another implementation in Ruby: https://github.com/ueno/ruby-gpgme
+* Another implementation in Ruby: https://github.com/ueno/ruby-gpgme (relies on [GPGME](http://www.gnupg.org/related_software/gpgme/), which at the moment does not support 64-bit Windows)
 
 ## Fallbacks
 

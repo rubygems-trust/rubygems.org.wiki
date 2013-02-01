@@ -21,8 +21,8 @@ A common misconception seems to be that it's a good idea to distribute signing r
 
 A better solution would be to store signatures and public keys in a separate location (e.g. a separate API). Preferably also on a different server that is isolated and well secured. The RubyGems CLI would provide the means for retrieving and using this information. This would mean you'd have to do something along the lines of the following to sign and push a Gem:
 
-    $ gem sign example-1.0.0.gem ./signatures/example-1.0.0.gem
-    $ gem push example-1.0.0.gem --signature=./signatures/example-1.0.0.gem
+    $ gem sign example-1.0.0.gem ./signatures/example-1.0.0.gem.sig
+    $ gem push example-1.0.0.gem --signature=./signatures/example-1.0.0.gem.sig
     Pushing example-1.0.0.gem with the provided signature...
 
 ## X509

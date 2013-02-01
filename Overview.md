@@ -1,43 +1,42 @@
-Goals
+## Goals
 
+* Know when a gem on the rubygems server has changed since upload
+* Allow for gem to be revoked when it’s malicious
+* Patch rubygems binary to warn on insecure downloads
 
-Know when a gem on the rubygems server has changed since upload
-Allow for gem to be revoked when it’s malicious
-Patch rubygems binary to warn on insecure downloads
-Bonus goals
+## Bonus goals
 
+* Be able to verify the identity of the gem owner
+* Be able to verify if gem pulled from ruby/gems.org was actually built by the gem owner
+* Ability to trust multiple CAs (use case - local gem server, alternative gem repositories)
 
-Be able to verify the identity of the gem owner
-Be able to verify if gem pulled from ruby/gems.org was actually built by the gem owner
-Ability to trust multiple CAs (use case - local gem server, alternative gem repositories)
-Constraints
+## Constraints
 
+* Limit complexity on gem developer side
+* Limit complexity on gem user side
 
-Limit complexity on gem developer side
-Limit complexity on gem user side
+## What can we use?
 
-What can we use?
+* Currently gems can already be  signed using https://github.com/rubygems/rubygems/blob/1.8/lib/rubygems/security.rb
+ * Breaks constraint #2 - Gem users will need to allow a key for every gem used
+ * Breaks constraint #1 - Will require a different key setup (not currently easily integrated in system) per gem
 
-Currently gems can already be  signed using https://github.com/rubygems/rubygems/blob/1.8/lib/rubygems/security.rb
-Breaks constraint #2 - Gem users will need to allow a key for every gem used
-Breaks constraint #1 - Will require a different key setup (not currently easily integrated in system) per gem
+## Proposal: Chained Trust Model
 
-Proposal: Chained Trust Model
+* Rubygems.org acts as a certificate authority
+* CA signs developer’s certificates
+* CA can revoke developer certificates
+* Gems signed with developer certificates
+* Root CA kept offline
 
-Rubygems.org acts as a certificate authority
-Signs developer’s certificates
-Can revoke developer certificates
-Gems signed with developer certificates
-Root CA kept offline
-We should look at 
+## We should look at 
 
+* Linux PPA repos
+* Apple App Store signing
+* Chrome web store signing
+* Blackberry signing process
 
-Linux PPA repos
-Apple App Store signing
-Chrome web store signing
-Blackberry signing process
-...
+## Implementation / Traction
 
-Implementation / Traction
-Forked rubygems.org and rubygems under https://github.com/rubygems-trus
-Request cbetta in #rubygems-trust to get added to the team to work on this
+* Forked rubygems.org and rubygems under https://github.com/rubygems-trust
+* Request cbetta in #rubygems-trust to get added to the team to work on this

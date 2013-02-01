@@ -1,0 +1,25 @@
+This page discusses the various advantages/disadvantages of using X509 or
+OpenPGP for signing in Rubygems.
+
+## X509
+
+Advantages:
+
+* Already supported in pure Ruby by using the OpenSSL library
+
+Disadvantages:
+
+* Probably requires more work to set up a proper infrastructure
+* Does OpenSSL work on Windows?
+
+## OpenPGP
+
+Advantages:
+
+* Existing infrastructure (key servers) is extremely easy to use.
+* Existing set of tools and proper documentation
+
+Disadvantages:
+
+* Existing tools are mostly Unix only
+* Required a pure Ruby implementation for it to be adopted

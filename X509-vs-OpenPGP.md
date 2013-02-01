@@ -10,7 +10,7 @@ Advantages:
 Disadvantages:
 
 * Probably requires more work to set up a proper infrastructure
-* Does OpenSSL work on Windows?
+* Is OpenSSL always available and does it work on Windows?
 
 ## OpenPGP
 

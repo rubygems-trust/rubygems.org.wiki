@@ -39,6 +39,8 @@ When downloading a Gem you should assume it's a bomb waiting to explode, you don
 
 ## X509
 
+Wikipedia article: https://en.wikipedia.org/wiki/X.509
+
 Advantages:
 
 * Already supported in pure Ruby by using the OpenSSL library
@@ -57,6 +59,8 @@ Notes:
 * The current implementation in Rubygems creates a self signed X509 certificate without a password
 
 ## OpenPGP
+
+Wikipedia article: https://en.wikipedia.org/wiki/Pretty_Good_Privacy
 
 Advantages:
 

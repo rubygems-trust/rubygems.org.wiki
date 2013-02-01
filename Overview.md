@@ -21,6 +21,8 @@
  * Breaks constraint #2 - Gem users will need to allow a key for every gem used
  * Breaks constraint #1 - Will require a different key setup (not currently easily integrated in system) per gem
 
+See [[X509 vs OpenPGP]] for information about the various advantages/disadvantages of X509 and OpenPGP.
+
 ## Proposal: Chained Trust Model
 
 Rubygems.org (or another delegated organisation) acts as a certificate authority and manages a chain of trust using x509 certificates (or similar) which are used by developers to sign gems.

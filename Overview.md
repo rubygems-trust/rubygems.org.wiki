@@ -29,6 +29,8 @@ Rubygems.org (or another delegated organisation) acts as a certificate authority
 
 Read more about the [[Chain of Trust Model]].
 
+> How do we handle revocation somewhere in the chain, and how will revocation lists be distributed? - raggi
+
 ## We should look at 
 
 * Linux PPA repos

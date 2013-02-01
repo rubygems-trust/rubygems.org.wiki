@@ -10,6 +10,11 @@ Regardless of the solution the following things are required:
 * It should be commonly available *or* easy to install if it's not
 * It should work on the common OS' such as as Mac OS X, Windows and the various Linux distributions
 
+## Existing Resources
+
+* Discussion on the Rubygems mailing list from 2011: http://rubyforge.org/pipermail/rubygems-developers/2011-May/006598.html
+* Proof of concept plugin for Rubygems that uses GPG (by shelling out): https://github.com/grant-olson/rubygems-openpgp
+
 ## Misconceptions
 
 A common misconception seems to be that it's a good idea to distribute signing related information (e.g. the public key) in a Gem itself. Using such a system is not a very good idea since it introduces a circular dependency: to verify an unverified Gem you must first unpack it, then verify it. Because one should assume that unpacking a Gem can potentially lead to your system going boom this isn't a very good solution.
@@ -19,11 +24,6 @@ A better solution would be to store signatures and public keys in a separate loc
     $ gem sign example-1.0.0.gem ./signatures/example-1.0.0.gem
     $ gem push example-1.0.0.gem --signature=./signatures/example-1.0.0.gem
     Pushing example-1.0.0.gem with the provided signature...
-
-## Existing Resources
-
-* Discussion on the Rubygems mailing list from 2011: http://rubyforge.org/pipermail/rubygems-developers/2011-May/006598.html
-* Proof of concept plugin for Rubygems that uses GPG (by shelling out): https://github.com/grant-olson/rubygems-openpgp
 
 ## X509
 

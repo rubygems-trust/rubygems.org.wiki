@@ -21,12 +21,12 @@ Disadvantages:
 * Probably requires more work to set up a proper infrastructure
 * Is OpenSSL always available and does it work on Windows?
   * [win32openssl](http://slproweb.com/products/Win32OpenSSL.html)
-* The current implementation in Rubygems creates a self signed X509 certificate without a password
 
 Notes:
 
 * Maven uses X509: http://mrhaki.blogspot.com/2009/05/development-jar-signing-in-maven.html
 * Available on Jruby by installing `jruby-openssl`, see https://github.com/jruby/jruby/tree/master/gems/jruby-openssl for more information
+* The current implementation in Rubygems creates a self signed X509 certificate without a password
 
 ## OpenPGP
 

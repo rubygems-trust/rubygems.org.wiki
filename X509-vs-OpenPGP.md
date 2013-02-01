@@ -24,4 +24,9 @@ Disadvantages:
 
 * Existing tools are mostly Unix only
   * [Gpg4Win](http://www.gpg4win.org/) (Windows) and [GPG Tools](https://www.gpgtools.org/) (OS X)
-* Required a Ruby library for it to be adopted
+* Required a pure Ruby implementation for it to be adopted
+
+
+## Fallbacks
+
+Whatever the solution, there should be a fall-back in case the requirements for the verification process can not be met (e.g. OpenSSL is not installed). When this is the case the user should be notified that Gem signing is not enabled due to missing dependencies.

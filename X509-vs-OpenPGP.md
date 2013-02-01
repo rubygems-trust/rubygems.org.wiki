@@ -38,6 +38,8 @@ A better solution would be to store signatures and public keys in a separate loc
 
 When downloading a Gem you should assume it's a bomb waiting to explode, you don't want to even touch it until you're absolutely sure it's safe. The structure above would make this impossible as you first have to extract the Gem in order to be able to verify it.
 
+**Update**: apparently I (Yorick) am overly paranoid so take the above statement with a grain of salt.
+
 ## X509
 
 * Wikipedia article: https://en.wikipedia.org/wiki/X.509

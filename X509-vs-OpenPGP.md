@@ -53,6 +53,7 @@ Disadvantages:
 * Is OpenSSL always available and does it work on Windows?
   * [win32openssl](http://slproweb.com/products/Win32OpenSSL.html)
 * Not distributed: people need to trust/sign a single CA (RubyGems in this case) similar to how it works with SSL certificates
+* Apple is deprecating OpenSSL on OS X in favour of Common Crypto meaning the use of X509 might become troublesome in the near future
 
 Notes:
 

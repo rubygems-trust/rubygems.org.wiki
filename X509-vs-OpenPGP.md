@@ -8,6 +8,7 @@ Regardless of the solution the following things are required:
 * It should work on the various Ruby implementations such as MRI, Jruby, Rubinius, etc
 * It should be easy to set up, a developer should be able to get started in 10-15 minutes
 * It should be commonly available *or* easy to install if it's not
+* It should work on the common OS' such as as Mac OS X, Windows and the various Linux distributions
 
 ## X509
 

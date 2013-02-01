@@ -1,5 +1,5 @@
 This page discusses the various advantages/disadvantages of using X509 or
-OpenPGP for signing in Rubygems.
+OpenPGP for signing in Rubygems. Please join `#rubygems-trust` on Freenode if you want to join the discussion.
 
 ## Requirements
 

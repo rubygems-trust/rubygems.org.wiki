@@ -64,7 +64,7 @@ Notes:
 * Maven uses X509: http://mrhaki.blogspot.com/2009/05/development-jar-signing-in-maven.html
 * Available on Jruby by installing `jruby-openssl`, see https://github.com/jruby/jruby/tree/master/gems/jruby-openssl for more information
 * The current implementation in Rubygems creates a self signed X509 certificate without a password
-* https://gist.github.com/a665b156386773a9bdf7
+* https://gist.github.com/8e0f4e8d56fbaf90d387 https://gist.github.com/a665b156386773a9bdf7
 
 ## OpenPGP
 

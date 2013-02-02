@@ -85,6 +85,8 @@ Disadvantages:
 
 Notes:
 
+* Perl uses PGP (optionally): https://metacpan.org/module/CPAN#Cryptographically-signed-modules
+* Python also includes optional support for PGP: http://docs.python.org/2/distutils/uploading.html
 * Sonatype (one of the major maven repos) uses PGP: http://www.sonatype.com/people/2012/03/the-first-line-of-defense-checksums-and-pgp-signatures-in-repositories/
 * Available Ruby implementation (though a partial one): https://github.com/singpolyma/openpgp
 * Another implementation: https://github.com/ueno/ruby-gpgme (relies on [GPGME](http://www.gnupg.org/related_software/gpgme/), which at the moment [does not support 64-bit Windows](http://www.gnupg.org/download/supported_systems.en.html))

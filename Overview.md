@@ -14,6 +14,7 @@
 
 * Limit complexity on gem developer side
 * Limit complexity on gem user side
+* Rubygems is a project run by volunteers so up-front and maintenance costs should be considered
 
 ## What can we use?
 

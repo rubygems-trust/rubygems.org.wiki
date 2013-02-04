@@ -56,10 +56,10 @@ Advantages:
 Disadvantages:
 
 * Probably requires more work to set up a proper infrastructure
-* Not installed by default on Windows
-  * [win32openssl](http://slproweb.com/products/Win32OpenSSL.html)
-* Apple is deprecating OpenSSL on OS X in favour of Common Crypto meaning the use of X509 might become troublesome in the near future
-* Not distributed: people need to trust/sign a single CA (RubyGems in this case) similar to how it works with SSL certificates
+* Not installed by default on Windows (but required for many popular applications like Rubygems with rubygems.org as a source over HTTPS, or Ruby on Rails)
+  * [win32openssl](http://slproweb.com/products/Win32OpenSSL.html) 
+* Apple is deprecating OpenSSL on OS X in favour of Common Crypto meaning the use of X509 might become troublesome in the near future (only hypothetical at this point)
+* Not distributed: people need to trust/sign a single CA (RubyGems in this case) similar to how it works with SSL certificates. However multiple CAs could be supported for alternative sources.
 
 Notes:
 

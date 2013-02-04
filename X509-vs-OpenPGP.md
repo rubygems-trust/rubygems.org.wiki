@@ -17,9 +17,11 @@ Regardless of the solution the following things are required:
 * Information about signing jar files: http://docs.oracle.com/javase/tutorial/deployment/jar/signing.html
 * A Ruby wrapper around various cryptography algorithms, including X509: https://github.com/krypt/krypt
 
-## Misconceptions
+## Concerns around bundled certificates
 
 A common misconception seems to be that it's a good idea to distribute signing related information (e.g. the public key) in a Gem itself. Using such a system is not a very good idea since it introduces a circular dependency: to verify an unverified Gem you must first unpack it, then verify it. Because one should assume that unpacking a Gem can potentially lead to your system going boom this isn't a very good solution.
+
+> Couldn't we just check the signature before executing any code from the gem? - jstr
 
 A better solution would be to store signatures and public keys in a separate location (e.g. a separate API). Preferably also on a different server that is isolated and well secured. The RubyGems CLI would provide the means for retrieving and using this information. This would mean you'd have to do something along the lines of the following to sign and push a Gem:
 

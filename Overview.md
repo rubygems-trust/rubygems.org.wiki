@@ -31,6 +31,7 @@ Rubygems.org (or another delegated organisation) acts as a certificate authority
 Read more about the [[Chain of Trust Model]].
 
 > How do we handle revocation somewhere in the chain, and how will revocation lists be distributed? - raggi
+> Multiple options, including [OCSP](http://en.wikipedia.org/wiki/Online_Certificate_Status_Protocol) or shipping CRLs with rubygems distributions - jstr
 
 ## We should look at 
 

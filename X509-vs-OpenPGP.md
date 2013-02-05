@@ -67,7 +67,7 @@ Notes:
 * Available on Jruby by installing `jruby-openssl`, see https://github.com/jruby/jruby/tree/master/gems/jruby-openssl for more information
 * The current implementation in Rubygems creates a self signed X509 certificate without a password
 * https://gist.github.com/8e0f4e8d56fbaf90d387 https://gist.github.com/a665b156386773a9bdf7
-* Small guide on using the various parts OpenSSL/X509: http://www.madboa.com/geek/openssl/
+* Small guide on using the various parts of OpenSSL/X509: http://www.madboa.com/geek/openssl/
 
 ## OpenPGP
 

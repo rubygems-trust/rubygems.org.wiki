@@ -16,6 +16,7 @@ Regardless of the solution the following things are required:
 * Proof of concept plugin for Rubygems that uses GPG (by shelling out): https://github.com/grant-olson/rubygems-openpgp
 * Information about signing jar files: http://docs.oracle.com/javase/tutorial/deployment/jar/signing.html
 * A Ruby wrapper around various cryptography algorithms, including X509: https://github.com/krypt/krypt
+* Java library (e.g. for jruby) for various cryptography algorithms: http://www.bouncycastle.org/java.html
 
 ## Concerns around bundled certificates
 

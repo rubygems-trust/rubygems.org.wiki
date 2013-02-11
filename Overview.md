@@ -1,3 +1,7 @@
+## Doc
+
+https://docs.google.com/document/d/1fobWhPRqB4_JftFWh6iTWClUo_SPBnxqbBTdAvbb_SA/edit?usp=sharing
+
 ## Goals
 
 * Know when a gem on the rubygems server has changed since upload

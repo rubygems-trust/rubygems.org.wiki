@@ -2,4 +2,4 @@
 p=. !http://rubygems.org/images/logo.png!
 </div>
 
-Greetings! This is a fork of "rubygems.org":https://github.com/rubygems/rubygems.org for the discussion and implementation of cryptographic signing of RubyGems. To get started, see the "Overview for CA proposed solution":Overview and "Up to speed":Up-to-speed for general introduction.
+Greetings! This is a fork of "rubygems.org":https://github.com/rubygems/rubygems.org for the discussion and implementation of cryptographic signing of RubyGems. To get started, see the [["Overview for proposed CA solution"|Overview]] and [[Up to speed|Up-to-speed]] for general introduction.

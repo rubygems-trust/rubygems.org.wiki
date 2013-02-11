@@ -39,8 +39,8 @@ These topics are very important however not directly affect choice of solution. 
 ## Proposed solutions.
 Following pages are for tracking discussion progress in each category. Expected on each page: brief description of specific solution, a short summary of pros and cons with consideration of each ruby user use cases, list of important discussion issues for user to participate and come to consensus.
 
-* Gem is self signed by gem maintainer. [Self signed solution](self_signed_solution).
-* Centralized Certificate authority and chain of trust. [CA solution](CA_solution).
+* Gem is self signed by gem maintainer. [SS solution](self_signed_solution).
+* Centralized Certificate Authority and chain of trust. [CA solution](CA_solution).
 * Web of trust. [WOT solution](WOT_solution).
 * Double independent signatures. [DS solution](DS_solution).
 

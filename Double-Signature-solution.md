@@ -13,7 +13,7 @@ DS solution based on following principals:
 
 To implement DS.
 * Rubygems.org  is required to support a request for recent gem releases – an announce. Trivial change.
-* Implement TC as crawler daemon that generates signatures and simple web app to display gem signatures to the public. Quite simple task if at first phase something simple as [SHA512](http://ruby-doc.org/stdlib-1.9.3/libdoc/openssl/rdoc/OpenSSL/Digest.html) is used as signature.
+* Implement TC as crawler daemon that generates signatures and static web server to display gem signatures to the public. Quite simple task if at first phase something simple as [SHA512](http://ruby-doc.org/stdlib-1.9.3/libdoc/openssl/rdoc/OpenSSL/Digest.html) is used as signature.
 * Change gem installer binary that downloads signatures from TCs and validates gem before any installation actions. Also same binary may be used to check gem withdrawal requests. The most time consuming part. However if we stick just to SHA512 signature it looks like doable task in not so long time.
 
 Addressed Goals and Constrains:

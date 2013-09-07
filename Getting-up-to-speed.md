@@ -4,7 +4,7 @@ This page should give you a general understanding of the issue under discussion 
 Please, stay focus, keep every discussion to specific issue and do not try to state a whole solution in a single discussion thread. The problem is too complex to get over it in one jump.
 
 ## The Problem.
-Ruby world has been enjoying a true freedom of software and true sharing of code by running  Rubygems.org package repository. At early days security concern was not a priority and current approach allows you to install code and its dependencies automatically without any validation of code authenticity in package you installing. Most of the packages are maintained on volunteer base and do not have constant monitoring or independent code review. If attacker gets access to Rubygems.org and alters code hosted in the repository that is hard to notice currently. That allows attacker silently to gain full access over you credential at “legitimate” installation / update time. Well, if magnitude of the gem code authentication problem still not clear to you just [watch Ben Smith’s presentation](http://www.youtube.com/watch?v=z-5bO0Q1J9s) than google on “Rubygems.org security been compromised” to gain more in-deep explanations.
+Ruby world has been enjoying a true freedom of software and true sharing of code by running Rubygems.org package repository. In the early days, security concerns were not a priority, and the current approach allows you to automatically install code and its dependencies without any validation of code authenticity. Most of the packages are maintained on a volunteer basis and do not have constant monitoring or independent code review. If an attacker gets access to Rubygems.org and alters code hosted in the repository, that can easily go undetected by you. This allows an attacker to silently gain full access over your credentials at "legitimate" installation / update time. (If the magnitude of this gem code authentication problem is still not clear to you, just [watch Ben Smith’s presentation](http://www.youtube.com/watch?v=z-5bO0Q1J9s), then google "Rubygems.org security been compromised" to find more in-depth explanations.
 
 **Facts:**
 * Rubygems.org repository keeps duplication copy of release version of code usually available in external development repository.
@@ -13,7 +13,7 @@ Ruby world has been enjoying a true freedom of software and true sharing of code
 * Installing gem from public repository without ability to authenticate code is simple not acceptable for significant part of ruby community.
 * Authentication must be supported on many Ruby implementations / platforms. MRI, Jruby, Ruby on windows.
 
-## What is reasonable code authentication solution?
+## What is a reasonable code authentication solution?
 Ruby community needs to find one solution (ideally) that suites vast diversity of users. Therefore  any productive discussion on solution must consider interest of all major user groups. 
 
 Categories of ruby users (use cases):

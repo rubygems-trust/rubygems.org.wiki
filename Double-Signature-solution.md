@@ -1,10 +1,10 @@
-In contrast to other proposed solutions Double Signature (DS) does not jump the gun of strong encryption right from the beginning of implementation. There is a strong believe [CA is an overkill](https://github.com/rubygems-trust/rubygems.org/issues/18) for the problem. See [DS comments](https://github.com/rubygems-trust/rubygems.org/issues/17) thread to discuss its reasoning. DS method shifts focus from mandate trusted certificates in ruby community to a help to Rubygems.org **identifying attempts of changing gem after public version was released**. The door to build full scale identity authentication is still open with DS and can be done at second phase if practical demand exists. 
+In contrast to other proposed solutions Double Signature (DS) does not jump the gun of strong encryption right from the beginning of implementation. There is a strong belief [CA is an overkill](https://github.com/rubygems-trust/rubygems.org/issues/18) for the problem. See [DS comments](https://github.com/rubygems-trust/rubygems.org/issues/17) thread to discuss its reasoning. DS method shifts focus from mandate trusted certificates in ruby community to a help to Rubygems.org **identifying attempts of changing gem after public version was released**. The door to build full scale identity authentication is still open with DS and can be done at second phase if practical demand exists. 
 
 DS solution based on following principals:
 * gem signature service is separate from Rubygems.org (REPO) and handled by Trust Centre (TC) hosts;
 * TC host must not have any public user accounts, just an admin;
 * chance one TC is hacked low but realistic - do not trust to any TC alone;
-* risk of two independent TCs are hacked at same time is practically negligible fro most users;
+* risk of two independent TCs are hacked at same time is practically negligible for most users;
 * gem installer can validate gem signatures from two, three and more TCs;
 * gem release can be made to the public one time only. If any critical error or compromise is found gem then release can be announced as unavailable;
 * once release been announced unavailable it is final state. It can not be revert back as available. Instead a new release with next version number can be made to the public.
@@ -12,8 +12,8 @@ DS solution based on following principals:
 * TC has to support https for signature publishing (https://tc1.rubygems.org/signatures/hike/versions/1.2.1/SHA512)
 
 To implement DS.
-* Rubygems.org  is required to support a request for recent gem releases – an announce. Trivial change.
-* Implement TC as crawler daemon that generates signatures and static web server to display gem signatures to the public. Quite simple task if at first phase something simple as [SHA512](http://ruby-doc.org/stdlib-1.9.3/libdoc/openssl/rdoc/OpenSSL/Digest.html) is used as signature.
+* Rubygems.org is required to support a request for recent gem releases – an announcement. Trivial change.
+* Implement TC as crawler daemon that generates signatures and static web server to display gem signatures to the public. Quite simple task if at first phase something simple like [SHA512](http://ruby-doc.org/stdlib-1.9.3/libdoc/openssl/rdoc/OpenSSL/Digest.html) is used as signature.
 * Change gem installer binary that downloads signatures from TCs and validates gem before any installation actions. Also same binary may be used to check gem withdrawal requests. The most time consuming part. However if we stick just to SHA512 signature it looks like doable task in not so long time.
 
 Addressed Goals and Constrains:
@@ -48,7 +48,7 @@ Addressed Goals and Constrains:
 1. gem installer identifies gem package is tampered by mismatch with at least one signature 
 1. gem installer notifies local user and sends report to REPO support
 
-Note, in case missing signature gem package is not tampered but installation can not continue.<BR/> 
+Note, in case missing signature gem package is not tampered with but installation can not continue.<BR/> 
 Bonus. The most popular packages will be under constant monitoring by end users installations.
 
 ### Installation of gem – when extra care required
@@ -65,7 +65,7 @@ Bonus. TC service can be an alternative to those companies who just need an insu
 1. REPO support marks compromised gem as unavailable for download
 1. REPO announces the gem release as  unavailable
 1. TC reads announce and replace gem release signature by “withdrawn”
-1. As part of maintenance gem installer run with “check” command that reads signatures for all localy installed gems. In case “withdrawn” is found notifies local user.
+1. As part of maintenance gem installer run with “check” command that reads signatures for all locally-installed gems. In case “withdrawn” is found notifies local user.
 1. Local user confirms removal for “withdrawn” gem.
 
 

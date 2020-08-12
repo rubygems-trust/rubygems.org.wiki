@@ -9,7 +9,7 @@ Ruby world has been enjoying a true freedom of software and true sharing of code
 **Facts:**
 * Rubygems.org repository keeps duplication copy of release version of code usually available in external development repository.
 * This public repository is huge and runs under volunteer support. Any solution should keep this limitation in mind.
-* Ruby community is very divers and decentralized. Lets keep the freedom. No pushing.
+* Ruby community is very diverse and decentralized. Lets keep the freedom. No pushing.
 * Installing gem from public repository without ability to authenticate code is simple not acceptable for significant part of ruby community.
 * Authentication must be supported on many Ruby implementations / platforms. MRI, Jruby, Ruby on windows.
 

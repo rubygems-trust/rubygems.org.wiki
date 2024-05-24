@@ -42,7 +42,7 @@ Following pages are for tracking discussion progress in each category. Expected 
 * Gem is self signed by gem maintainer. [SS solution](self_signed_solution).
 * Centralized Certificate Authority and chain of trust. [CA solution](CA_solution).
 * Web of trust. [WOT solution](WOT_solution).
-* Double independent signatures. [DS solution](DS_solution).
+* Double independent signatures. [DS solution](Double-Signature-solution).
 
 ## Conclusion.
 We need to come into agreement on changes required to Rubygems.org and gem installation binaries.
